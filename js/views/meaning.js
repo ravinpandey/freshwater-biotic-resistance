@@ -40,8 +40,8 @@ export function meaningView(data) {
   draw();
   return [
     h("h2", {}, "Is it a different measurement, or a different claim?"),
-    h("p", { class: "rule" }, h("strong", {}, "How we decide. "), comparisonRule),
-    h("p", { class: "meta" }, originTag(data, "ours"), "The classifications on this page are ours. The linked evidence comes from the papers."),
+    h("p", { class: "rule" }, h("strong", {}, "The rule used here. "), comparisonRule),
+    h("p", { class: "meta" }, originTag(data, "project"), "The classifications on this page were made for this project. The linked evidence comes from the papers."),
     holder,
   ];
 }

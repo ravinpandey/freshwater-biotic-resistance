@@ -70,13 +70,13 @@ const CHARTS = {
     "Counts from the Results text. Bars show the percentage of mesocosms: 66.7% and 7.6%."),
   petruzzellaRoots: () => figure("Modelled probability that the invader forms roots",
     bars([0, 1, 2, 4].map((n) => [n === 1 ? "1 native species" : `${n} native species`, rootProbability(n), `${Math.round(100 * rootProbability(n))}%`]), 1),
-    "Calculated by us from the equation printed in Figure 1A, p = 1 / [1 + e^−(1.67 − 0.866x)]. These are model values, not observed percentages."),
+    "Calculated from the equation printed in Figure 1A, p = 1 / [1 + e^−(1.67 − 0.866x)]. These are model values, not observed percentages."),
   petruzzellaShoots: () => figure("Invader shoot weight beside each native species",
     bars([["Bare sediment", 1.71, "1.71 g"], ["U. vulgaris, non-rooted", 1.44, "1.44 g"], ["C. demersum, non-rooted", 1.42, "1.42 g"],
       ["P. perfoliatus, rooted", 1.0, "1.00 g", true], ["M. spicatum, rooted", 0.91, "0.91 g", true]], 1.8),
     "Mean dry weight from Table 2 (n = 6 each). Standard deviations are between 0.16 and 0.28 g."),
   cuthbertDiet: () => figure("Native prey were eaten more than their share", dietPlot(),
-    "Approximate means read by us from Figure 2 (n = 6 per ratio). The paper’s error bars are not redrawn. At the lowest ratio, the mean is close to the no-preference line."),
+    "Approximate means read from Figure 2 (n = 6 per ratio). The paper’s error bars are not redrawn. At the lowest ratio, the mean is close to the no-preference line."),
 };
 
 export const chart = (name) => CHARTS[name]();

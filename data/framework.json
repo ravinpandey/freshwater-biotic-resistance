@@ -33,9 +33,9 @@
     }
   ],
   "origins": {
-    "author": { "label": "Author-reported", "help": "The publication itself says or shows this. We paraphrase it." },
+    "author": { "label": "Author-reported", "help": "The publication itself says or shows this. Paraphrased here." },
     "expert": { "label": "Expert annotation", "help": "Defined or coded by the Hi Knowledge researchers." },
-    "ours": { "label": "Our interpretation", "help": "Our own reading. The publication does not state it in this form." }
+    "project": { "label": "Project interpretation", "help": "An interpretation made for this project. The publication does not state it in this form." }
   },
   "dimensions": {
     "H": { "name": "Hypothesis", "question": "What does the study claim?" },
@@ -44,7 +44,7 @@
     "E": { "name": "Evidence", "question": "What did the study find?" }
   },
   "assessment": [
-    { "id": "relation", "name": "Relationship to the central hypothesis", "origin": "ours",
+    { "id": "relation", "name": "Relationship to the central hypothesis", "origin": "project",
       "values": {
         "leprieur": { "text": "Direct test", "claims": ["L-H2", "L-O1"] },
         "petruzzella": { "text": "Direct test", "claims": ["P-H2", "P-O1"] },

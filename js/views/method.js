@@ -9,7 +9,7 @@ export function methodView(data) {
     h("div", { class: "prose" },
       h("p", {}, "The three papers were chosen because they use the same hypothesis in different ways and are openly licensed. Two test the diversity claim at very different scales. The third examines predation, which the hypothesis is often taken to include."),
       h("p", {}, `Each paper was read in full and broken into ${data.claims.length} short statements under four headings: hypothesis, operationalization, context and evidence. Statements are paraphrased. ${direct} of them link to the exact passage, and the rest to a table, a figure, a spreadsheet or the statements they build on.`),
-      h("p", {}, "Every statement carries one of three labels, so that a reader can tell a published result from an expert’s coding or from our own reading:"),
+      h("p", {}, "Every statement carries one of three labels, so that a reader can tell a published result from an expert’s coding or from an interpretation made for this project:"),
       originLegend(data),
       h("p", {}, "Charts are redrawn from published numbers. One is read off a figure and marked as approximate, and one is calculated from a published equation. No published figure is reproduced."),
       h("h3", {}, "Limits"),
@@ -27,6 +27,5 @@ export function methodView(data) {
         h("p", { class: "links" }, externalLink("https://doi.org/10.1111/geb.13082", "doi.org/10.1111/geb.13082"), externalLink(hypothesis.definitionSource.url, "Definition in Table 1"))),
       h("li", {}, h("p", {}, "Hi Knowledge, invasion biology hypothesis network, with the annotated spreadsheet for biotic resistance. Accessed 28 December 2026."),
         h("p", { class: "links" }, externalLink(hypothesis.networkUrl, "Network"), externalLink(hypothesis.spreadsheetUrl, "Spreadsheet")))),
-    h("p", { class: "prose" }, "AI tools were used to make this application. The README in the repository says which ones and for what."),
   ];
 }

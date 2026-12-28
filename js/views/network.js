@@ -31,12 +31,12 @@ export function networkView(data) {
       h("blockquote", {}, hypothesis.definition.lead, `“${hypothesis.definition.quoted}.”`),
       h("p", { class: "meta" }, originTag(data, "expert"), externalLink(hypothesis.definitionSource.url, hypothesis.definitionSource.label)),
       h("p", {}, hypothesis.alias),
-      h("p", {}, "The two branches are our own grouping. They are not part of the Hi Knowledge network."),
+      h("p", {}, "The two branches were defined for this project. They are not part of the Hi Knowledge network."),
       h("p", { class: "links" }, externalLink(hypothesis.networkUrl, "Open the Hi Knowledge network"), externalLink(hypothesis.spreadsheetUrl, "Download its annotated spreadsheet"))],
     branch: (b) => [
       h("h2", {}, b.name),
       h("p", { class: "lead" }, b.claim),
-      h("p", { class: "meta" }, originTag(data, "ours")),
+      h("p", { class: "meta" }, originTag(data, "project")),
       h("p", {}, b.note),
       h("p", {}, b.relation === "direct" ? "Direct tests: " : "Indirect evidence: ", b.studies.map((s, i) => [i ? " and " : "", studyName(data.study(s))]))],
     study: (s) => [

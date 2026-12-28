@@ -91,7 +91,7 @@ for (const [device, viewport] of [["desktop", { width: 1280, height: 860 }], ["p
 
   check("evidence detail always belongs to the filtered list", "#evidence", async (page) => {
     const shown = () => page.textContent(".detail .id");
-    for (const [filter, value] of [["study", "cuthbert"], ["origin", "ours"], ["study", "petruzzella"], ["origin", ""], ["type", "table"]]) {
+    for (const [filter, value] of [["study", "cuthbert"], ["origin", "project"], ["study", "petruzzella"], ["origin", ""], ["type", "table"]]) {
       await page.selectOption(`#filter-${filter}`, value);
       const listed = await page.locator(".claim-list .id").allTextContents();
       assert.ok(listed.includes(await shown()), `${filter}=${value}: detail shows ${await shown()}`);

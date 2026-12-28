@@ -45,14 +45,14 @@ export function causalView(data) {
       h("div", { class: "controls" }, choice("Study", data.studies.map((s) => [s.id, s.short]), state.study, (v) => { state.study = v; draw(v); })),
       h("h3", {}, title),
       h("div", { class: "causal" }, diagram, h("ol", { class: "edges" }, items)),
-      h("div", { class: "limit" }, h("h3", {}, "What this design cannot show"), h("p", {}, limit), h("p", { class: "meta" }, originTag(data, "ours"))));
+      h("div", { class: "limit" }, h("h3", {}, "What this design cannot show"), h("p", {}, limit), h("p", { class: "meta" }, originTag(data, "project"))));
     if (focus) holder.querySelector(`button[data-value="${focus}"]`)?.focus();
   }
 
   draw();
   return [
     h("h2", {}, "What each study can say about cause"),
-    h("p", { class: "intro" }, "The diagrams are our reconstruction of each study’s reasoning. Choose a relationship in the list to highlight it."),
+    h("p", { class: "intro" }, "The diagrams are a reconstruction of each study’s reasoning. Choose a relationship in the list to highlight it."),
     holder,
   ];
 }

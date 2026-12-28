@@ -14,7 +14,7 @@ export async function loadData() {
 }
 
 /**
- * URL of a claim's source. It points at the section, figure or table, and where we have a
+ * URL of a claim's source. It points at the section, figure or table, and where there is a
  * search phrase it adds a text fragment, so the browser scrolls to and highlights the passage.
  */
 export function sourceUrl(claim, study) {

@@ -12,7 +12,7 @@ Leprieur 2008 and Petruzzella 2018 test the same claim, that more native species
 
 | | Leprieur 2008 | Petruzzella 2018 | Cuthbert 2018 |
 |---|---|---|---|
-| Relationship to the hypothesis (our interpretation) | Direct test | Direct test | Indirect, mechanistic |
+| Relationship to the hypothesis (project interpretation) | Direct test | Direct test | Indirect, mechanistic |
 | Reported finding | No significant support | Supporting | Limited resistance |
 | Hi Knowledge annotation | Questioned | Not listed | Not listed |
 
@@ -41,9 +41,9 @@ Leprieur 2008 and Petruzzella 2018 test the same claim, that more native species
 
 - *Author-reported*: the publication says or shows it.
 - *Expert annotation*: it comes from the Hi Knowledge researchers.
-- *Our interpretation*: our own reading, linked to the statements it rests on.
+- *Project interpretation*: an interpretation made for this project, linked to the statements it rests on.
 
-**Classification.** To separate measurement from meaning, we take the sentence one study tests and swap in the other study's measurements. If the sentence stays the same, the difference is one of measurement. If it has to change, the difference is one of meaning.
+**Classification.** To separate measurement from meaning, the sentence one study tests is combined with the other study's measurements. If the sentence stays the same, the difference is one of measurement. If it has to change, the difference is one of meaning.
 
 **Verification.** Search phrases used in source links were matched against the online full text, and each occurs exactly once in its article. Numbers were compared with the text, tables and figures.
 

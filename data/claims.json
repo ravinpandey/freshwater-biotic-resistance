@@ -251,7 +251,7 @@
     "id": "L-N1",
     "study": "leprieur",
     "dimension": "E",
-    "origin": "ours",
+    "origin": "project",
     "statement": "A non-significant correlation is an absence of support in these data. It does not show that biotic resistance is absent.",
     "basedOn": [
       "L-E1",
@@ -262,7 +262,7 @@
     "id": "L-N2",
     "study": "leprieur",
     "dimension": "C",
-    "origin": "ours",
+    "origin": "project",
     "statement": "The design supports an adjusted association, not a causal effect. Unmeasured factors may remain, and introduction effort is only approximated.",
     "basedOn": [
       "L-O3",
@@ -585,11 +585,11 @@
     "id": "P-X1",
     "study": "petruzzella",
     "dimension": "E",
-    "origin": "ours",
-    "statement": "Not listed in the Hi Knowledge spreadsheet. The newest study we found there dates from 2015, before this paper.",
+    "origin": "project",
+    "statement": "Not listed in the Hi Knowledge spreadsheet. The newest study found there dates from 2015, before this paper.",
     "source": {
       "type": "spreadsheet",
-      "label": "Our search of the Hi Knowledge biotic resistance spreadsheet, 28 December 2026",
+      "label": "Search of the Hi Knowledge biotic resistance spreadsheet, 28 December 2026",
       "anchor": ""
     },
     "url": "https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Biotic_resistance.xlsx"
@@ -598,7 +598,7 @@
     "id": "P-N1",
     "study": "petruzzella",
     "dimension": "E",
-    "origin": "ours",
+    "origin": "project",
     "statement": "The richness trend includes buckets with no native plants. It therefore mixes the effect of having any natives with the effect of having more species, and only one four-species mixture was tested.",
     "basedOn": [
       "P-O1",
@@ -793,11 +793,11 @@
     "id": "C-X1",
     "study": "cuthbert",
     "dimension": "E",
-    "origin": "ours",
-    "statement": "Not listed in the Hi Knowledge spreadsheet. The newest study we found there dates from 2015, before this paper.",
+    "origin": "project",
+    "statement": "Not listed in the Hi Knowledge spreadsheet. The newest study found there dates from 2015, before this paper.",
     "source": {
       "type": "spreadsheet",
-      "label": "Our search of the Hi Knowledge biotic resistance spreadsheet, 28 December 2026",
+      "label": "Search of the Hi Knowledge biotic resistance spreadsheet, 28 December 2026",
       "anchor": ""
     },
     "url": "https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Biotic_resistance.xlsx"
@@ -806,7 +806,7 @@
     "id": "C-N1",
     "study": "cuthbert",
     "dimension": "E",
-    "origin": "ours",
+    "origin": "project",
     "statement": "Native species richness was never varied and establishment was never measured. The study informs one possible mechanism and is not a direct test of the biodiversity hypothesis.",
     "basedOn": [
       "C-O1",

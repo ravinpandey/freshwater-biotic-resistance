@@ -2,7 +2,7 @@
 import { h, externalLink } from "./dom.js";
 import { sourceUrl } from "./data.js";
 
-/** Label saying who makes a statement: the authors, the Hi Knowledge experts, or us. */
+/** Label saying who makes a statement: the authors, the Hi Knowledge experts, or this project. */
 export const originTag = (data, origin) =>
   h("span", { class: `origin origin-${origin}`, title: data.framework.origins[origin].help }, data.framework.origins[origin].label);
 
