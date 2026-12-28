@@ -64,7 +64,7 @@ const CHARTS = {
     bars([["GDP", 43.06, "43.06%"], ["Basin area", 15.08, "15.08%"], ["Urban area", 13.94, "13.94%"],
       ["Population density", 13.36, "13.36%"], ["Altitude range", 7.11, "7.11%"],
       ["Native richness", 5.16, "5.16%", true], ["Net primary productivity", 2.26, "2.26%"]], 45),
-    "Values from Table 2 (n = 597). These shares show strength only. They do not show whether an effect is positive or negative."),
+    "Values from Table 2 (n = 597). These are shares of the independent contribution of the seven variables together. They are not shares of all variation, and they show neither direction nor cause."),
   petruzzellaColonization: () => figure("Mesocosms where the invader rooted in the sediment",
     bars([["Bare sediment", 66.7, "4 of 6"], ["With native plants", 7.6, "5 of 66", true]], 100),
     "Counts from the Results text. Bars show the percentage of mesocosms: 66.7% and 7.6%."),

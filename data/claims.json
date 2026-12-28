@@ -187,7 +187,7 @@
     "study": "leprieur",
     "dimension": "E",
     "origin": "author",
-    "statement": "Human factors together had 70% of the independent effect. GDP alone had 43.06%, native richness 5.16%.",
+    "statement": "Human factors together had 70% of the total independent contribution of the seven variables. GDP alone had 43.06%, native richness 5.16%.",
     "source": {
       "type": "table",
       "label": "Table 2",
@@ -378,7 +378,7 @@
     "study": "petruzzella",
     "dimension": "O",
     "origin": "author",
-    "statement": "The diversity effect was split into a complementarity part and a selection part.",
+    "statement": "The effect of diversity on native biomass, with four species, was split into a complementarity part and a selection part.",
     "source": {
       "type": "passage",
       "label": "Materials and Methods, Additive Partitioning of Diversity Effects, paragraph 1",
@@ -391,7 +391,7 @@
     "study": "petruzzella",
     "dimension": "C",
     "origin": "author",
-    "statement": "The experiment used 72 mesocosms in a greenhouse in the Netherlands in summer 2016, and ran for 10 weeks.",
+    "statement": "The experiment used 72 mesocosms in a greenhouse in the Netherlands in summer 2016. It ran for 10 weeks, including 2 weeks for the native plants to establish before the invader was added.",
     "source": {
       "type": "passage",
       "label": "Materials and Methods, Experimental Design, paragraph 1",
@@ -521,7 +521,7 @@
     "study": "petruzzella",
     "dimension": "E",
     "origin": "author",
-    "statement": "The authors say the decline is better explained by particular species or functional groups than by richness itself.",
+    "statement": "The authors suggest that competition with particular species or functional groups may explain the decline better than richness itself.",
     "source": {
       "type": "passage",
       "label": "Discussion, paragraph 3",

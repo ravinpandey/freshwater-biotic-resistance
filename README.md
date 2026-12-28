@@ -118,7 +118,7 @@ tests/              browser tests
 ## AI-assisted tools
 
 - **Claude (Anthropic), Claude Opus 5.6 in Claude Code** searched for candidate papers and proposed the selection, extracted and paraphrased the statements, drafted the classifications and causal diagrams, wrote the code, the tests and this README, and checked the statements and links against the online articles.
-- **ChatGPT (OpenAI)** reviewed the paper selection. Its suggestions led to the two branches and the separate evidence labels. It later reviewed the finished application, which led to a fix in the evidence filters, a clearer introduction and the browser tests.
+- **ChatGPT (OpenAI)** reviewed the paper selection. Its suggestions led to the two branches and the separate evidence labels. It later reviewed the finished application, which led to a fix in the evidence filters, a clearer introduction and the browser tests. A third review compared the statements with the three papers, which led to more precise wording on experimental setup, predictions and explanatory variables.
 
 The candidate chose the direction, approved the papers and set the evidence framework and the requirements. The application itself contains no AI component and sends no data anywhere.
 

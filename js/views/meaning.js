@@ -51,7 +51,7 @@ function swapTest(data, comparison, ...studies) {
     h("p", { class: "note" }, "These sentences are what each study expects, not what it found."),
     h("ol", {}, studies.map((s, i) => h("li", {},
       h("p", { class: "meta" }, i ? "The same frame, filled in by" : "The sentence tested by", studyName(s), claimLinks(data, s.proposition.claims)),
-      h("p", { class: "sentence" }, "Where ", h("mark", {}, s.proposition.cause), ", ", h("mark", {}, s.proposition.effect), "."),
+      h("p", { class: "sentence" }, "Where ", h("mark", {}, s.proposition.condition), ", ", h("mark", {}, s.proposition.expectation), "."),
       h("p", { class: "idea" }, "In short: ", s.proposition.idea)))),
     h("p", { class: "result" }, kindTag(comparison.verdict), h("span", {}, comparison.test)));
 }

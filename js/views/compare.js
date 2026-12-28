@@ -37,10 +37,10 @@ export function compareView(data) {
 
   function cell(study, item) {
     if (!item) return h("td", { "data-label": study.short, class: "empty" }, "No further hypothesis part");
-    const origins = [...new Set(item.claims.map((id) => data.claim(id).origin))].filter((o) => o !== "author");
+    const origins = [...new Set(item.claims.map((id) => data.claim(id).origin))];
     return h("td", { "data-label": study.short },
       h("p", {}, item.text),
-      h("p", { class: "meta" }, origins.map((o) => originTag(data, o)), claimLinks(data, item.claims)));
+      h("p", { class: "meta" }, origins.join() !== "author" && origins.map((o) => originTag(data, o)), claimLinks(data, item.claims)));
   }
 
   draw();
