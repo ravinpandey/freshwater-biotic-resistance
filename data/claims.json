@@ -134,7 +134,7 @@
     "study": "leprieur",
     "dimension": "C",
     "origin": "author",
-    "statement": "Basin area (r = 0.592) and net primary productivity (r = 0.514) both correlate positively with native richness.",
+    "statement": "Basin area (r = 0.592) and net primary productivity (r = 0.514) both correlate positively with native richness. These are partial correlations, each controlling for the other variable.",
     "source": {
       "type": "passage",
       "label": "Materials and Methods, Databases, paragraph 2",
@@ -508,7 +508,7 @@
     "study": "petruzzella",
     "dimension": "E",
     "origin": "author",
-    "statement": "The diversity effect came mainly from selection. Complementarity was slightly negative.",
+    "statement": "The effect of diversity on native biomass came mainly from selection. Complementarity was slightly negative.",
     "source": {
       "type": "passage",
       "label": "Results, paragraph 3, and Figure 4",
@@ -579,6 +579,32 @@
       "label": "Results, paragraph 3",
       "anchor": "sec8",
       "find": "Native biomass at the highest species richness level"
+    }
+  },
+  {
+    "id": "P-E10",
+    "study": "petruzzella",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "The third hypothesis was only partly supported. Shoot weight and growth rate were lowest with rooted natives and mixtures, but root weight was not consistently lower.",
+    "source": {
+      "type": "passage",
+      "label": "Discussion, paragraph 4",
+      "anchor": "sec9",
+      "find": "partly supported our third hypothesis"
+    }
+  },
+  {
+    "id": "P-E11",
+    "study": "petruzzella",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "Besides competition for nutrients, the authors consider that dense native plants block the invader physically. They cannot rule out plant chemicals.",
+    "source": {
+      "type": "passage",
+      "label": "Discussion, paragraph 5",
+      "anchor": "sec9",
+      "find": "acting as a physical barrier"
     }
   },
   {
@@ -755,7 +781,7 @@
     "study": "cuthbert",
     "dimension": "E",
     "origin": "author",
-    "statement": "Confidence intervals for the two single-prey curves overlapped at every density, so feeding rates were similar.",
+    "statement": "Confidence intervals for the two single-prey curves overlapped at every density, so the authors infer similar feeding. The curve for the native prey tended to be higher.",
     "source": {
       "type": "passage",
       "label": "Results, and Figure 1",

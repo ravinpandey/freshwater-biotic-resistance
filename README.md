@@ -26,7 +26,7 @@ Leprieur 2008 and Petruzzella 2018 test the same claim, that more native species
 | Compare studies | Read hypothesis, operationalization, context and evidence side by side |
 | Meaning or measurement | Compare two studies at a time, with a reason for each classification |
 | Causal diagrams | See what each design tested, assumed or left unmeasured |
-| Evidence | Search and filter 63 statements and open the source passage, table or figure |
+| Evidence | Search and filter 65 statements and open the source passage, table or figure |
 
 | | |
 |---|---|

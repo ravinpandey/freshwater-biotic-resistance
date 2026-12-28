@@ -72,8 +72,8 @@
         { "name": "Proposed cause", "kind": "same", "a": "Number of native fish species", "b": "Number of native plant species", "why": "Native species richness is the cause in both.", "claims": ["L-O1", "P-O1"] },
         { "name": "How the cause varies", "kind": "measurement", "a": "Counted as it occurs in nature", "b": "Set by the experimenters: 0, 1, 2 or 4 species", "why": "Observing and manipulating richness address the same sentence, but support different strengths of causal inference.", "claims": ["L-O1", "P-O1"] },
         { "name": "Outcome", "kind": "measurement", "a": "Number of established non-native species", "b": "Rooting and growth of one invader", "why": "Both stand for invasion success. This is the closest call: a count of successful invaders and the vigour of one invader can come apart.", "claims": ["L-O2", "P-O3", "P-O4"] },
-        { "name": "Scale", "kind": "measurement", "a": "River basins worldwide", "b": "10-litre buckets", "why": "The sentence is unchanged, but Petruzzella et al. note that small and large scales often give opposite patterns.", "claims": ["L-C1", "P-C6", "P-C4"] },
-        { "name": "Extra hypothesis", "kind": "meaning", "a": "None about which species are present", "b": "Species similar to the invader resist it most", "why": "Petruzzella’s third hypothesis is about which species are present, not how many. It is a different proposition inside the same paper.", "claims": ["P-H3", "P-E5"] }
+        { "name": "Scale", "kind": "measurement", "a": "River basins worldwide", "b": "10-litre buckets", "why": "The sentence is unchanged, but Petruzzella et al. note that the hypothesis is largely supported at small scales, while opposite patterns are seen at larger ones.", "claims": ["L-C1", "P-C6", "P-C4"] },
+        { "name": "Extra hypothesis", "kind": "meaning", "a": "None about which species are present", "b": "Species similar to the invader resist it most", "why": "Petruzzella’s third hypothesis is about which species are present, not how many. It is a different proposition inside the same paper, and it was only partly supported.", "claims": ["P-H3", "P-E5", "P-E10"] }
       ]
     },
     {
@@ -84,7 +84,7 @@
       "summary": "Both are controlled experiments on resistance, but one varies how many native species there are and the other examines what a single predator eats. Weak predation would not refute a diversity effect, and a diversity effect would not show that predation is strong.",
       "aspects": [
         { "name": "Proposed cause", "kind": "meaning", "a": "Number of native species", "b": "Feeding choices of one native predator", "why": "Swapping these changes the sentence being tested.", "claims": ["P-O1", "C-H2", "C-N1"] },
-        { "name": "Mechanism", "kind": "meaning", "a": "Competition between plants", "b": "Predation", "why": "These are different ecological processes, acting between different trophic levels.", "claims": ["P-H2", "C-H2"] },
+        { "name": "Mechanism", "kind": "meaning", "a": "Mainly competition between plants", "b": "Predation", "why": "These are different ecological processes. Competition here is between plants at the same trophic level, while predation links two levels.", "claims": ["P-H2", "P-E11", "C-H2"] },
         { "name": "Who resists", "kind": "meaning", "a": "The plant community", "b": "One predator species", "why": "Resistance is a property of a community in one study and of an interaction in the other.", "claims": ["P-O1", "C-C1"] },
         { "name": "Outcome", "kind": "measurement", "a": "Rooting and growth of the invader", "b": "Number of invaders eaten", "why": "Both are proxies for invasion success. Eating is the more distant one, because establishment was not observed.", "claims": ["P-O3", "C-O2", "C-N1"] },
         { "name": "Design", "kind": "same", "a": "Controlled experiment", "b": "Controlled experiment", "why": "Both assign treatments rather than observing them in the field.", "claims": ["P-C1", "C-C2"] }
@@ -99,7 +99,7 @@
       "aspects": [
         { "name": "Proposed cause", "kind": "meaning", "a": "Number of native species", "b": "Feeding choices of one native predator", "why": "A basin can be rich or poor in species whatever one predator prefers to eat.", "claims": ["L-O1", "C-H2", "C-N1"] },
         { "name": "Mechanism", "kind": "meaning", "a": "Competition, assumed and not observed", "b": "Predation, observed directly", "why": "The process that is supposed to do the resisting is different.", "claims": ["L-H1", "C-E1"] },
-        { "name": "Outcome", "kind": "measurement", "a": "Number of established non-native species", "b": "Number of invaders eaten", "why": "Each is a proxy for invasion success, at opposite ends of the process.", "claims": ["L-O2", "C-O2"] },
+        { "name": "Outcome", "kind": "measurement", "a": "Number of established non-native species", "b": "Number of invaders eaten", "why": "Established species are the result of successful invasions. Prey eaten is only one step that might influence whether an invader establishes.", "claims": ["L-O2", "C-O2"] },
         { "name": "Scale", "kind": "measurement", "a": "River basins worldwide", "b": "Single animals in 8 cm dishes", "why": "A difference in where the measurement is made. It limits how far each result generalizes.", "claims": ["L-C1", "C-C2"] }
       ]
     }

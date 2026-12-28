@@ -7,7 +7,7 @@ export function methodView(data) {
   return [
     h("h2", {}, "How this was made"),
     h("div", { class: "prose" },
-      h("p", {}, "The three papers were chosen because they use the same hypothesis in different ways and are openly licensed. Two test the diversity claim at very different scales. The third examines predation, which the hypothesis is often taken to include."),
+      h("p", {}, "The three papers were chosen because they use the same hypothesis in different ways and are openly licensed. Two test the diversity claim at very different scales. The third examines predation, which its authors treat as part of biotic resistance."),
       h("p", {}, `Each paper was read in full and broken into ${data.claims.length} short statements under four headings: hypothesis, operationalization, context and evidence. Statements are paraphrased. ${direct} of them link to the exact passage, and the rest to a table, a figure, a spreadsheet or the statements they build on.`),
       h("p", {}, "Every statement carries one of three labels, so that a reader can tell a published result from an expert’s coding or from an interpretation made for this project:"),
       originLegend(data),

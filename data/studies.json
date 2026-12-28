@@ -12,7 +12,7 @@
       "O": [ { "label": "Explanatory variable", "text": "Number of native fish species.", "claims": ["L-O1"] },
              { "label": "Outcome", "text": "Number of established non-native fish species.", "claims": ["L-O2"] },
              { "label": "Test", "text": "Rank correlation after controlling for environment and human activity.", "claims": ["L-O3"] } ],
-      "C": [ { "label": "Setting", "text": "1,055 river basins on over 80% of Earth’s land surface; 597 with complete data.", "claims": ["L-C1", "L-C2"] },
+      "C": [ { "label": "Setting", "text": "1,055 river basins on over 80% of the world’s continental area; 597 with complete data.", "claims": ["L-C1", "L-C2"] },
              { "label": "Organisms", "text": "Freshwater fish, 9,968 species.", "claims": ["L-C1"] },
              { "label": "Design", "text": "Observational. Introduction effort is represented by proxies such as GDP.", "claims": ["L-C3", "L-N2"] } ],
       "E": [ { "label": "Main result", "text": "No significant link between native and non-native richness (rₛ = −0.034, p = 0.400).", "claims": ["L-E1", "L-E2"] },
@@ -31,7 +31,7 @@
       ],
       "edges": [
         { "from": "x", "to": "y", "status": "association", "text": "The hypothesized effect: negative. Tested as an adjusted correlation and not significant.", "claims": ["L-O3", "L-E1"] },
-        { "from": "env", "to": "x", "status": "background", "text": "Basin area and productivity correlate with native richness, so they were controlled for.", "claims": ["L-C4"] },
+        { "from": "env", "to": "x", "status": "background", "text": "Basin area and productivity correlate with native richness. The test controls for both, and for altitude range.", "claims": ["L-C4"] },
         { "from": "env", "to": "y", "status": "background", "text": "Altitude range and basin area correlate weakly but positively with non-native richness.", "claims": ["L-E6"] },
         { "from": "hum", "to": "y", "status": "association", "text": "All three human indicators are positively related to non-native richness.", "claims": ["L-E3", "L-E6"] },
         { "from": "prop", "to": "y", "status": "unmeasured", "text": "How many fish were released, and how often, was not measured directly.", "claims": ["L-C3", "L-N2"] }
@@ -54,8 +54,8 @@
       "C": [ { "label": "Setting", "text": "72 mesocosms in a Dutch greenhouse over 10 weeks.", "claims": ["P-C1"] },
              { "label": "Organisms", "text": "Four native submerged plants and one invader, Lagarosiphon major.", "claims": ["P-C2"] },
              { "label": "Design", "text": "Controlled experiment with nutrients mainly in the sediment.", "claims": ["P-C1", "P-C3"] } ],
-      "E": [ { "label": "Main result", "text": "Rooting became less likely as richness rose (χ² = 9.25, p = 0.002), and shoot growth fell.", "claims": ["P-E2", "P-E3"] },
-             { "label": "What mattered more", "text": "Mainly a selection effect: productive rooted species did most of the resisting.", "claims": ["P-E4", "P-E5", "P-E6"] },
+      "E": [ { "label": "Main result", "text": "Root formation became less likely as richness rose (χ² = 9.25, p = 0.002), and shoot growth fell.", "claims": ["P-E2", "P-E3"] },
+             { "label": "What mattered more", "text": "Mainly a selection effect on native biomass. The two productive rooted species resisted most, though the third hypothesis was only partly supported.", "claims": ["P-E4", "P-E5", "P-E6", "P-E10"] },
              { "label": "How to read it", "text": "Supporting, with the caveat that the trend includes buckets with no native plants.", "claims": ["P-N1"] } ]
     },
     "causal": {
@@ -71,7 +71,7 @@
       "edges": [
         { "from": "x", "to": "y", "status": "experiment", "text": "Richness was assigned. The invader rooted and grew less at higher richness.", "claims": ["P-E2", "P-E3"] },
         { "from": "x", "to": "bio", "status": "experiment", "text": "Four-species buckets held 29.2% more native biomass than the average monoculture.", "claims": ["P-E9"] },
-        { "from": "id", "to": "bio", "status": "experiment", "text": "The two rooted species produced most of the biomass: the selection effect.", "claims": ["P-E4"] },
+        { "from": "id", "to": "bio", "status": "experiment", "text": "The two rooted species grew most when planted alone and dominated the mixtures: the selection effect.", "claims": ["P-E4"] },
         { "from": "bio", "to": "y", "status": "hypothesized", "text": "The authors propose that greater native biomass suppressed the invader. This link was inferred, not manipulated.", "claims": ["P-E8"] },
         { "from": "res", "to": "y", "status": "unmeasured", "text": "Every bucket received the same two invader fragments, so effects of introduction effort or field conditions were not studied.", "claims": ["P-C4", "P-C5"] }
       ]
