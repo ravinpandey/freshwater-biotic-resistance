@@ -1,0 +1,818 @@
+[
+  {
+    "id": "L-H1",
+    "study": "leprieur",
+    "dimension": "H",
+    "origin": "author",
+    "statement": "Biotic resistance predicts that species-poor communities host more non-native species, because species-rich ones are more competitive.",
+    "source": {
+      "type": "passage",
+      "label": "Introduction, paragraph 2",
+      "anchor": "s1",
+      "find": "species-poor communities will host more non-native species"
+    }
+  },
+  {
+    "id": "L-H2",
+    "study": "leprieur",
+    "dimension": "H",
+    "origin": "author",
+    "statement": "The study therefore expects a negative relationship between native and non-native species richness.",
+    "source": {
+      "type": "passage",
+      "label": "Introduction, paragraph 2",
+      "anchor": "s1",
+      "find": "a negative relationship is expected between native and non-native"
+    }
+  },
+  {
+    "id": "L-H3",
+    "study": "leprieur",
+    "dimension": "H",
+    "origin": "author",
+    "statement": "Three hypotheses are compared: human activity, biotic acceptance and biotic resistance.",
+    "source": {
+      "type": "passage",
+      "label": "Introduction, paragraph 2",
+      "anchor": "s1",
+      "find": "have been proposed to explain invasion patterns"
+    }
+  },
+  {
+    "id": "L-O1",
+    "study": "leprieur",
+    "dimension": "O",
+    "origin": "author",
+    "statement": "For biotic resistance, the explanatory variable is the number of native fish species.",
+    "source": {
+      "type": "passage",
+      "label": "Materials and Methods, Databases, paragraph 2",
+      "anchor": "s4a",
+      "find": "number of native fish species. The area of each river basin"
+    }
+  },
+  {
+    "id": "L-O2",
+    "study": "leprieur",
+    "dimension": "O",
+    "origin": "author",
+    "statement": "A species counts as non-native if it was historically absent from the basin and has a self-reproducing population there.",
+    "source": {
+      "type": "passage",
+      "label": "Materials and Methods, Databases, paragraph 1",
+      "anchor": "s4a",
+      "find": "We considered as non-native a species"
+    }
+  },
+  {
+    "id": "L-O3",
+    "study": "leprieur",
+    "dimension": "O",
+    "origin": "author",
+    "statement": "Native richness is correlated (Spearman) with what remains of non-native richness after a Poisson model accounts for environment and human activity.",
+    "source": {
+      "type": "passage",
+      "label": "Materials and Methods, Modelling method, paragraph 7",
+      "anchor": "s4c",
+      "find": "we analysed the form and the significance of the relationship between the number of native species and the residuals"
+    }
+  },
+  {
+    "id": "L-O4",
+    "study": "leprieur",
+    "dimension": "O",
+    "origin": "author",
+    "statement": "Hierarchical partitioning estimates the independent contribution of each of seven variables.",
+    "source": {
+      "type": "passage",
+      "label": "Materials and Methods, Modelling method, paragraph 2",
+      "anchor": "s4c",
+      "find": "We therefore evaluated the independent explanatory power"
+    }
+  },
+  {
+    "id": "L-C1",
+    "study": "leprieur",
+    "dimension": "C",
+    "origin": "author",
+    "statement": "The maps cover 9,968 fish species in 1,055 river basins, on more than 80% of the world’s continental area.",
+    "source": {
+      "type": "figure",
+      "label": "Figure 1, caption",
+      "anchor": "pbio-0060028-g001",
+      "find": "The maps were drawn using species occurrence data"
+    }
+  },
+  {
+    "id": "L-C2",
+    "study": "leprieur",
+    "dimension": "C",
+    "origin": "author",
+    "statement": "All seven explanatory variables were available for 597 basins, which form the sample for the tests.",
+    "source": {
+      "type": "passage",
+      "label": "Materials and Methods, Modelling method, paragraph 6",
+      "anchor": "s4c",
+      "find": "We applied hierarchical partitioning to a subsample of 597 basins"
+    }
+  },
+  {
+    "id": "L-C3",
+    "study": "leprieur",
+    "dimension": "C",
+    "origin": "author",
+    "statement": "Population density, urban area and GDP serve as stand-ins for introduction effort and habitat disturbance.",
+    "source": {
+      "type": "passage",
+      "label": "Materials and Methods, Databases, paragraph 2",
+      "anchor": "s4a",
+      "find": "were used as quantitative surrogates for propagule pressure"
+    }
+  },
+  {
+    "id": "L-C4",
+    "study": "leprieur",
+    "dimension": "C",
+    "origin": "author",
+    "statement": "Basin area (r = 0.592) and net primary productivity (r = 0.514) both correlate positively with native richness.",
+    "source": {
+      "type": "passage",
+      "label": "Materials and Methods, Databases, paragraph 2",
+      "anchor": "s4a",
+      "find": "both basin area and NPP are positively correlated to native species richness"
+    }
+  },
+  {
+    "id": "L-C5",
+    "study": "leprieur",
+    "dimension": "C",
+    "origin": "author",
+    "statement": "A published correction replaced supplementary Dataset S1. It states that the figures and analysis are unaffected.",
+    "source": {
+      "type": "passage",
+      "label": "Correction, PLoS Biology 6(12): e322",
+      "anchor": "",
+      "find": "The figures and analysis presented elsewhere"
+    },
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2605924/"
+  },
+  {
+    "id": "L-E1",
+    "study": "leprieur",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "Native richness and non-native richness show no significant adjusted correlation: rₛ = −0.034, p = 0.400, n = 597.",
+    "source": {
+      "type": "table",
+      "label": "Table 1, last row",
+      "anchor": "pbio-0060028-t001"
+    },
+    "chart": "leprieurTable1"
+  },
+  {
+    "id": "L-E2",
+    "study": "leprieur",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "The negative correlation that biotic resistance predicts was not significant once the other factors were controlled for.",
+    "source": {
+      "type": "passage",
+      "label": "Results, paragraph 2",
+      "anchor": "s2",
+      "find": "The negative correlation between native and non-native richness, expected"
+    }
+  },
+  {
+    "id": "L-E3",
+    "study": "leprieur",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "Human factors together had 70% of the independent effect. GDP alone had 43.06%, native richness 5.16%.",
+    "source": {
+      "type": "table",
+      "label": "Table 2",
+      "anchor": "pbio-0060028-t002"
+    },
+    "chart": "leprieurTable2"
+  },
+  {
+    "id": "L-E4",
+    "study": "leprieur",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "The authors conclude that their results support neither biotic resistance nor biotic acceptance.",
+    "source": {
+      "type": "passage",
+      "label": "Abstract",
+      "anchor": "abstract1",
+      "find": "our results do not provide support for either"
+    }
+  },
+  {
+    "id": "L-E5",
+    "study": "leprieur",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "They add that species-rich communities are not necessarily a barrier to invasion at the regional scale.",
+    "source": {
+      "type": "passage",
+      "label": "Discussion, paragraph 2",
+      "anchor": "s3",
+      "find": "regional species-rich communities are not necessarily a barrier"
+    }
+  },
+  {
+    "id": "L-E6",
+    "study": "leprieur",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "Significant positive correlations: GDP 0.550, urban area 0.556, population density 0.306, altitude range 0.264 and basin area 0.175.",
+    "source": {
+      "type": "table",
+      "label": "Table 1",
+      "anchor": "pbio-0060028-t001"
+    },
+    "chart": "leprieurTable1"
+  },
+  {
+    "id": "L-X1",
+    "study": "leprieur",
+    "dimension": "E",
+    "origin": "expert",
+    "statement": "Coded “Questioned”, with number of native species as the measure of biodiversity and number of exotic species as the measure of resistance.",
+    "source": {
+      "type": "spreadsheet",
+      "label": "Hi Knowledge biotic resistance spreadsheet, sheet “Relevant papers”, row 95",
+      "anchor": ""
+    },
+    "url": "https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Biotic_resistance.xlsx"
+  },
+  {
+    "id": "L-N1",
+    "study": "leprieur",
+    "dimension": "E",
+    "origin": "ours",
+    "statement": "A non-significant correlation is an absence of support in these data. It does not show that biotic resistance is absent.",
+    "basedOn": [
+      "L-E1",
+      "L-E2"
+    ]
+  },
+  {
+    "id": "L-N2",
+    "study": "leprieur",
+    "dimension": "C",
+    "origin": "ours",
+    "statement": "The design supports an adjusted association, not a causal effect. Unmeasured factors may remain, and introduction effort is only approximated.",
+    "basedOn": [
+      "L-O3",
+      "L-C3"
+    ]
+  },
+  {
+    "id": "P-H1",
+    "study": "petruzzella",
+    "dimension": "H",
+    "origin": "author",
+    "statement": "The paper takes Elton’s hypothesis to predict that species-richer communities resist invasion better.",
+    "source": {
+      "type": "passage",
+      "label": "Introduction, paragraph 2",
+      "anchor": "sec1",
+      "find": "predicts that species-richer communities are more resistant"
+    }
+  },
+  {
+    "id": "P-H2",
+    "study": "petruzzella",
+    "dimension": "H",
+    "origin": "author",
+    "statement": "Hypothesis 2: the invader establishes less well at higher native richness, through complementary or selection effects.",
+    "source": {
+      "type": "passage",
+      "label": "Introduction, paragraph 4",
+      "anchor": "sec1",
+      "find": "invader establishment success is lower in plant communities with greater native species richness"
+    }
+  },
+  {
+    "id": "P-H3",
+    "study": "petruzzella",
+    "dimension": "H",
+    "origin": "author",
+    "statement": "Hypothesis 3: establishment is lowest among rooted natives, because the invader is itself a rooted plant.",
+    "source": {
+      "type": "passage",
+      "label": "Introduction, paragraph 4",
+      "anchor": "sec1",
+      "find": "Interspecific competition should be strongest between functionally similar species"
+    }
+  },
+  {
+    "id": "P-O1",
+    "study": "petruzzella",
+    "dimension": "O",
+    "origin": "author",
+    "statement": "Native richness was set at four levels: bare sediment, 1, 2 and 4 species.",
+    "source": {
+      "type": "passage",
+      "label": "Materials and Methods, Experimental Design, paragraph 4, and Table 1",
+      "anchor": "sec4",
+      "find": "We established four levels of native plant species richness"
+    }
+  },
+  {
+    "id": "P-O2",
+    "study": "petruzzella",
+    "dimension": "O",
+    "origin": "author",
+    "statement": "Plant density was the same in every planted mesocosm, at 8 shoots.",
+    "source": {
+      "type": "passage",
+      "label": "Materials and Methods, Experimental Design, paragraph 2",
+      "anchor": "sec4",
+      "find": "The plant density in the mesocosms was kept constant"
+    }
+  },
+  {
+    "id": "P-O3",
+    "study": "petruzzella",
+    "dimension": "O",
+    "origin": "author",
+    "statement": "Colonization means that at least one invader fragment had roots attached in the sediment.",
+    "source": {
+      "type": "passage",
+      "label": "Materials and Methods, Plant Harvest and Data Collection, paragraph 1",
+      "anchor": "sec5",
+      "find": "We defined successful invader colonization as"
+    }
+  },
+  {
+    "id": "P-O4",
+    "study": "petruzzella",
+    "dimension": "O",
+    "origin": "author",
+    "statement": "Invader growth was measured as root and shoot dry weight, root:shoot ratio and relative growth rate.",
+    "source": {
+      "type": "passage",
+      "label": "Materials and Methods, Plant Harvest and Data Collection, paragraph 1",
+      "anchor": "sec5",
+      "find": "Total root and shoot DW were determined"
+    }
+  },
+  {
+    "id": "P-O5",
+    "study": "petruzzella",
+    "dimension": "O",
+    "origin": "author",
+    "statement": "Mixed models tested native richness, entered as 0, 1, 2 or 4 species, against each invader response.",
+    "source": {
+      "type": "passage",
+      "label": "Materials and Methods, Data Analyses, paragraph 2",
+      "anchor": "sec6",
+      "find": "species richness (0, 1, 2, or 4 species)"
+    }
+  },
+  {
+    "id": "P-O6",
+    "study": "petruzzella",
+    "dimension": "O",
+    "origin": "author",
+    "statement": "The diversity effect was split into a complementarity part and a selection part.",
+    "source": {
+      "type": "passage",
+      "label": "Materials and Methods, Additive Partitioning of Diversity Effects, paragraph 1",
+      "anchor": "sec7",
+      "find": "partitioned into a complementarity effect and selection effect"
+    }
+  },
+  {
+    "id": "P-C1",
+    "study": "petruzzella",
+    "dimension": "C",
+    "origin": "author",
+    "statement": "The experiment used 72 mesocosms in a greenhouse in the Netherlands in summer 2016, and ran for 10 weeks.",
+    "source": {
+      "type": "passage",
+      "label": "Materials and Methods, Experimental Design, paragraph 1",
+      "anchor": "sec4",
+      "find": "we established 72 mesocosms in a greenhouse"
+    }
+  },
+  {
+    "id": "P-C2",
+    "study": "petruzzella",
+    "dimension": "C",
+    "origin": "author",
+    "statement": "The invader is Lagarosiphon major, a rooted South African plant listed as invasive in Europe.",
+    "source": {
+      "type": "passage",
+      "label": "Materials and Methods, Plant Material, paragraph 2",
+      "anchor": "sec3",
+      "find": "We selected the South African species"
+    }
+  },
+  {
+    "id": "P-C3",
+    "study": "petruzzella",
+    "dimension": "C",
+    "origin": "author",
+    "statement": "Sediment was the main nutrient source, resembling restored shallow waters.",
+    "source": {
+      "type": "passage",
+      "label": "Discussion, paragraph 6",
+      "anchor": "sec9",
+      "find": "Our experiment was designed to have the sediment as the main nutrient source"
+    }
+  },
+  {
+    "id": "P-C4",
+    "study": "petruzzella",
+    "dimension": "C",
+    "origin": "author",
+    "statement": "The authors note that the hypothesis is largely supported at small scales, while opposite patterns appear at large scales.",
+    "source": {
+      "type": "passage",
+      "label": "Introduction, paragraph 2",
+      "anchor": "sec1",
+      "find": "opposite patterns are observed at larger spatial scales"
+    }
+  },
+  {
+    "id": "P-C5",
+    "study": "petruzzella",
+    "dimension": "C",
+    "origin": "author",
+    "statement": "Two invader fragments were added to every mesocosm.",
+    "source": {
+      "type": "passage",
+      "label": "Materials and Methods, Experimental Design, paragraph 5",
+      "anchor": "sec4",
+      "find": "Each propagule consisted of a 15-cm-long shoot"
+    }
+  },
+  {
+    "id": "P-C6",
+    "study": "petruzzella",
+    "dimension": "C",
+    "origin": "author",
+    "statement": "Each mesocosm was a 10-litre plastic bucket with a layer of pond sediment under washed sand.",
+    "source": {
+      "type": "passage",
+      "label": "Materials and Methods, Experimental Design, paragraph 3",
+      "anchor": "sec4",
+      "find": "The mesocosms consisted of 10 L white plastic buckets"
+    }
+  },
+  {
+    "id": "P-E1",
+    "study": "petruzzella",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "The invader rooted in the sediment in 5 of 66 planted mesocosms (7.6%) and 4 of 6 bare ones (66.7%), p = 0.002.",
+    "source": {
+      "type": "passage",
+      "label": "Results, paragraph 1",
+      "anchor": "sec8",
+      "find": "had fragments with roots attached to the sediment in only 5 out of 66"
+    },
+    "chart": "petruzzellaColonization"
+  },
+  {
+    "id": "P-E2",
+    "study": "petruzzella",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "The probability that the invader formed roots fell as native richness rose: χ² = 9.25, p = 0.002.",
+    "source": {
+      "type": "figure",
+      "label": "Figure 1A",
+      "anchor": "F1"
+    },
+    "chart": "petruzzellaRoots"
+  },
+  {
+    "id": "P-E3",
+    "study": "petruzzella",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "Invader shoot weight (F = 14.81, p < 0.001) and relative growth rate (F = 11.75, p = 0.001) also fell with richness.",
+    "source": {
+      "type": "figure",
+      "label": "Figure 2A and 2C",
+      "anchor": "F2"
+    }
+  },
+  {
+    "id": "P-E4",
+    "study": "petruzzella",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "The diversity effect came mainly from selection. Complementarity was slightly negative.",
+    "source": {
+      "type": "passage",
+      "label": "Results, paragraph 3, and Figure 4",
+      "anchor": "sec8",
+      "find": "The positive net diversity effect was mainly caused by a selection effect"
+    }
+  },
+  {
+    "id": "P-E5",
+    "study": "petruzzella",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "The authors say the decline is better explained by particular species or functional groups than by richness itself.",
+    "source": {
+      "type": "passage",
+      "label": "Discussion, paragraph 3",
+      "anchor": "sec9",
+      "find": "would not be explained by native species richness"
+    }
+  },
+  {
+    "id": "P-E6",
+    "study": "petruzzella",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "Invader shoot weight averaged 1.71 g on bare sediment, about 0.9 to 1.0 g with a rooted native and 1.4 g with a non-rooted native.",
+    "source": {
+      "type": "table",
+      "label": "Table 2, Shoot DW rows",
+      "anchor": "T2"
+    },
+    "chart": "petruzzellaShoots"
+  },
+  {
+    "id": "P-E7",
+    "study": "petruzzella",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "One native species, Utricularia vulgaris, began dying during the experiment, which may have helped the invader.",
+    "source": {
+      "type": "passage",
+      "label": "Results, paragraph 2",
+      "anchor": "sec8",
+      "find": "plants started dying. These results likely indicate"
+    }
+  },
+  {
+    "id": "P-E8",
+    "study": "petruzzella",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "The authors conclude that the results support Elton’s hypothesis, with native biomass lowering the invader’s success.",
+    "source": {
+      "type": "passage",
+      "label": "Discussion, paragraph 1",
+      "anchor": "sec9",
+      "find": "biotic resistance hypothesis and demonstrate that it can be applied to aquatic ecosystems"
+    }
+  },
+  {
+    "id": "P-E9",
+    "study": "petruzzella",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "Native biomass with four species was 29.2% above the average of the monocultures.",
+    "source": {
+      "type": "passage",
+      "label": "Results, paragraph 3",
+      "anchor": "sec8",
+      "find": "Native biomass at the highest species richness level"
+    }
+  },
+  {
+    "id": "P-X1",
+    "study": "petruzzella",
+    "dimension": "E",
+    "origin": "ours",
+    "statement": "Not listed in the Hi Knowledge spreadsheet. The newest study we found there dates from 2015, before this paper.",
+    "source": {
+      "type": "spreadsheet",
+      "label": "Our search of the Hi Knowledge biotic resistance spreadsheet, 28 December 2026",
+      "anchor": ""
+    },
+    "url": "https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Biotic_resistance.xlsx"
+  },
+  {
+    "id": "P-N1",
+    "study": "petruzzella",
+    "dimension": "E",
+    "origin": "ours",
+    "statement": "The richness trend includes buckets with no native plants. It therefore mixes the effect of having any natives with the effect of having more species, and only one four-species mixture was tested.",
+    "basedOn": [
+      "P-O1",
+      "P-O5",
+      "P-E2",
+      "P-E3"
+    ]
+  },
+  {
+    "id": "C-H1",
+    "study": "cuthbert",
+    "dimension": "H",
+    "origin": "author",
+    "statement": "Biotic resistance is described as non-native species being held back by resident predators and competitors, more strongly where there are more species.",
+    "source": {
+      "type": "passage",
+      "label": "Discussion, paragraph 1",
+      "anchor": "s4",
+      "find": "The biotic resistance hypothesis posits that non-native species can be prevented"
+    }
+  },
+  {
+    "id": "C-H2",
+    "study": "cuthbert",
+    "dimension": "H",
+    "origin": "author",
+    "statement": "The study’s expectation: invasion is likely to succeed if the native predator does not switch prey and strongly prefers native prey.",
+    "source": {
+      "type": "passage",
+      "label": "Introduction, paragraph 3",
+      "anchor": "s1",
+      "find": "A pattern of invasion success is theoretically likely"
+    }
+  },
+  {
+    "id": "C-O1",
+    "study": "cuthbert",
+    "dimension": "O",
+    "origin": "author",
+    "statement": "Experiment 1 offered each prey alone at five densities, for 24 hours, and counted prey eaten.",
+    "source": {
+      "type": "passage",
+      "label": "Material and methods, paragraph 2",
+      "anchor": "s2",
+      "find": "for the two prey species separately, five prey densities"
+    }
+  },
+  {
+    "id": "C-O2",
+    "study": "cuthbert",
+    "dimension": "O",
+    "origin": "author",
+    "statement": "Experiment 2 offered both prey together at seven ratios, for 3 hours, with six replicates per ratio.",
+    "source": {
+      "type": "passage",
+      "label": "Material and methods, paragraph 2",
+      "anchor": "s2",
+      "find": "the two prey species combined were presented to individual predators"
+    }
+  },
+  {
+    "id": "C-O3",
+    "study": "cuthbert",
+    "dimension": "O",
+    "origin": "author",
+    "statement": "Preference was measured with Chesson’s selectivity index, where 0.5 means no preference between two prey.",
+    "source": {
+      "type": "passage",
+      "label": "Material and methods, paragraph 5",
+      "anchor": "s2",
+      "find": "values of 0.5 are indicative of no selectivity"
+    }
+  },
+  {
+    "id": "C-C1",
+    "study": "cuthbert",
+    "dimension": "C",
+    "origin": "author",
+    "statement": "The predator is the native amphipod Gammarus duebeni celticus. Prey are the native mayfly Baetis rhodani and the invasive amphipod Crangonyx pseudogracilis.",
+    "source": {
+      "type": "passage",
+      "label": "Introduction, paragraph 3",
+      "anchor": "s1",
+      "find": "we thus compare the FRs, prey switching and prey preferences"
+    }
+  },
+  {
+    "id": "C-C2",
+    "study": "cuthbert",
+    "dimension": "C",
+    "origin": "author",
+    "statement": "Predators were starved for 24 hours and tested one at a time in dishes 8 cm across.",
+    "source": {
+      "type": "passage",
+      "label": "Material and methods, paragraph 2",
+      "anchor": "s2",
+      "find": "starved individually for 24 h in cylindrical arenas"
+    }
+  },
+  {
+    "id": "C-E1",
+    "study": "cuthbert",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "Offered alone, both prey produced a type II functional response, the form the authors call destabilizing for prey.",
+    "source": {
+      "type": "passage",
+      "label": "Results",
+      "anchor": "s3",
+      "find": "type II FRs were detected for predation on each prey species"
+    }
+  },
+  {
+    "id": "C-E2",
+    "study": "cuthbert",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "With both prey present, the predator significantly preferred the native mayfly: χ² = 59.29, d.f. = 1, p < 0.001.",
+    "source": {
+      "type": "passage",
+      "label": "Results",
+      "anchor": "s3",
+      "find": "indices indicated a significant preference for"
+    }
+  },
+  {
+    "id": "C-E3",
+    "study": "cuthbert",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "The native mayfly made up more of the diet than of the supply, and there was no sign of prey switching.",
+    "source": {
+      "type": "figure",
+      "label": "Figure 2",
+      "anchor": "RSOS180339F2"
+    },
+    "chart": "cuthbertDiet"
+  },
+  {
+    "id": "C-E4",
+    "study": "cuthbert",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "The authors conclude that this feeding pattern limits biotic resistance to the invader.",
+    "source": {
+      "type": "passage",
+      "label": "Abstract",
+      "anchor": "abstract1",
+      "find": "while simultaneously limiting biotic resistance against the invasive species"
+    }
+  },
+  {
+    "id": "C-E5",
+    "study": "cuthbert",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "Confidence intervals for the two single-prey curves overlapped at every density, so feeding rates were similar.",
+    "source": {
+      "type": "passage",
+      "label": "Results, and Figure 1",
+      "anchor": "s3",
+      "find": "confidence intervals overlapped across all prey densities"
+    }
+  },
+  {
+    "id": "C-E6",
+    "study": "cuthbert",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "Preference depended on the ratio offered: χ² = 64.50, d.f. = 6, p < 0.001.",
+    "source": {
+      "type": "passage",
+      "label": "Results",
+      "anchor": "s3",
+      "find": "Prey preferences were significantly affected by proportions available"
+    }
+  },
+  {
+    "id": "C-E7",
+    "study": "cuthbert",
+    "dimension": "E",
+    "origin": "author",
+    "statement": "The authors argue that the invader may be relieved from resistance by predators that eat disproportionately more native prey.",
+    "source": {
+      "type": "passage",
+      "label": "Discussion, paragraph 1",
+      "anchor": "s4",
+      "find": "populations may be alleviated of resistance by predators"
+    }
+  },
+  {
+    "id": "C-X1",
+    "study": "cuthbert",
+    "dimension": "E",
+    "origin": "ours",
+    "statement": "Not listed in the Hi Knowledge spreadsheet. The newest study we found there dates from 2015, before this paper.",
+    "source": {
+      "type": "spreadsheet",
+      "label": "Our search of the Hi Knowledge biotic resistance spreadsheet, 28 December 2026",
+      "anchor": ""
+    },
+    "url": "https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Biotic_resistance.xlsx"
+  },
+  {
+    "id": "C-N1",
+    "study": "cuthbert",
+    "dimension": "E",
+    "origin": "ours",
+    "statement": "Native species richness was never varied and establishment was never measured. The study informs one possible mechanism and is not a direct test of the biodiversity hypothesis.",
+    "basedOn": [
+      "C-O1",
+      "C-O2",
+      "C-C2",
+      "C-H1"
+    ]
+  }
+]

@@ -1,0 +1,104 @@
+# Biotic resistance in freshwater
+
+An interactive comparison of how three freshwater studies interpret, measure and test the **biotic resistance hypothesis**. Made for the EcoAIRE candidate screening task (TIB, Ref. 44/2026).
+
+**Open the application: https://ravinpandey.github.io/freshwater-biotic-resistance/**
+
+![Hypothesis network with two branches and three studies](docs/screenshots/network.png)
+
+## The answer in short
+
+Leprieur 2008 and Petruzzella 2018 test the same claim, that more native species means more resistance to invaders. They differ in measurement: one counts fish species in river basins worldwide, the other plants 0 to 4 species in buckets. Cuthbert 2018 makes a different claim under the same name, that a native predator resists an invader by eating it. That is a difference in meaning.
+
+| | Leprieur 2008 | Petruzzella 2018 | Cuthbert 2018 |
+|---|---|---|---|
+| Relationship to the hypothesis (our interpretation) | Direct test | Direct test | Indirect, mechanistic |
+| Reported finding | No significant support | Supporting | Limited resistance |
+| Hi Knowledge annotation | Questioned | Not listed | Not listed |
+
+"No significant support" is not evidence that biotic resistance is absent.
+
+## What you can do in it
+
+| View | Purpose |
+|---|---|
+| Hypothesis network | See how each study connects to the central hypothesis |
+| Compare studies | Read hypothesis, operationalization, context and evidence side by side |
+| Meaning or measurement | Compare two studies at a time, with a reason for each classification |
+| Causal diagrams | See what each design tested, assumed or left unmeasured |
+| Evidence | Search and filter 63 statements and open the source passage, table or figure |
+
+| | |
+|---|---|
+| ![Side-by-side comparison](docs/screenshots/compare.png) | ![Meaning or measurement](docs/screenshots/meaning.png) |
+| ![Causal diagram](docs/screenshots/causal.png) | ![Evidence with source link and chart](docs/screenshots/evidence.png) |
+
+## Methodology
+
+**Selection.** The hypothesis comes from the [Hi Knowledge invasion biology network](https://v2020.hi-knowledge.org/invasion-biology/). Its definition is taken from Enders et al. 2020, Table 1. The three papers were chosen for contrast in scale, design and interpretation, and because all are openly licensed.
+
+**Extraction.** Each paper was split into short paraphrased statements under the four headings of the task. Each statement has an identifier, a location (section and paragraph, table or figure) and one of three origins:
+
+- *Author-reported*: the publication says or shows it.
+- *Expert annotation*: it comes from the Hi Knowledge researchers.
+- *Our interpretation*: our own reading, linked to the statements it rests on.
+
+**Classification.** To separate measurement from meaning, we take the sentence one study tests and swap in the other study's measurements. If the sentence stays the same, the difference is one of measurement. If it has to change, the difference is one of meaning.
+
+**Verification.** Search phrases used in source links were matched against the online full text, and each occurs exactly once in its article. Numbers were compared with the text, tables and figures.
+
+**Charts.** Charts are redrawn from published numbers, and no published figure is reproduced. The chart for Cuthbert 2018 uses approximate values read off Figure 2. The rooting probabilities for Petruzzella 2018 are calculated from the equation printed in Figure 1A.
+
+**Limits.** Three papers show how a hypothesis is used, not whether it is true. The branches, difference labels and causal diagrams are interpretations. The Hi Knowledge spreadsheet lists only Leprieur 2008; the newest study found in it dates from 2015.
+
+## Extracted material
+
+| File | Content |
+|---|---|
+| [`data/claims.csv`](data/claims.csv) | All statements as a table, with source locations |
+| [`data/claims.json`](data/claims.json) | The same statements, as used by the application |
+| [`data/studies.json`](data/studies.json) | Citations, four-part summaries and causal diagrams |
+| [`data/framework.json`](data/framework.json) | Definition, branches, labels and pairwise comparisons |
+
+## Run it locally
+
+There is nothing to install or build. The page loads JSON files, so it needs a local server:
+
+```sh
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000. After editing the data, run `node scripts/check.mjs`. It checks that every reference resolves and rewrites `data/claims.csv`.
+
+```
+index.html          page shell
+css/styles.css      styles, light and dark
+js/main.js          navigation between views
+js/data.js          data loading and source links
+js/connect.js       lines between boxes
+js/charts.js        redrawn charts
+js/parts.js, dom.js shared pieces
+js/views/           one file per view
+scripts/check.mjs   data check and CSV export
+```
+
+**Deployment.** `.github/workflows/pages.yml` checks the data and publishes the site on every push to `main`. In the repository settings, Pages must be set to the source "GitHub Actions" once.
+
+## References
+
+- Cuthbert RN, Dickey JWE, McMorrow C, Laverty C, Dick JTA (2018). Resistance is futile: lack of predator switching and a preference for native prey predict the success of an invasive prey species. *Royal Society Open Science* 5(8): 180339. https://doi.org/10.1098/rsos.180339
+- Leprieur F, Beauchard O, Blanchet S, Oberdorff T, Brosse S (2008). Fish invasions in the world's river systems: when natural processes are blurred by human activities. *PLoS Biology* 6(2): e28. https://doi.org/10.1371/journal.pbio.0060028 (a [correction](https://doi.org/10.1371/journal.pbio.0060322) concerns only supplementary Dataset S1)
+- Petruzzella A, Manschot J, van Leeuwen CHA, Grutters BMC, Bakker ES (2018). Mechanisms of invasion resistance of aquatic plant communities. *Frontiers in Plant Science* 9: 134. https://doi.org/10.3389/fpls.2018.00134
+- Enders M, Havemann F, Ruland F, et al. (2020). A conceptual map of invasion biology: integrating hypotheses into a consensus network. *Global Ecology and Biogeography* 29(6): 978–991. https://doi.org/10.1111/geb.13082
+- Hi Knowledge. [Annotated spreadsheet for the biotic resistance hypothesis](https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Biotic_resistance.xlsx). Accessed 28 December 2026.
+
+## AI-assisted tools
+
+- **Claude (Anthropic), Claude Opus 5.6 in Claude Code** searched for candidate papers and proposed the selection, extracted and paraphrased the statements, drafted the classifications and causal diagrams, wrote the code and this README, and checked the statements and links against the online articles.
+- **ChatGPT (OpenAI)** reviewed the paper selection. Its suggestions led to the two branches and the separate evidence labels.
+
+The candidate chose the direction, approved the papers and set the evidence framework and the requirements. The application itself contains no AI component and sends no data anywhere.
+
+## Licences
+
+The three papers are published under Creative Commons Attribution licences, as stated in each article. The fonts Source Sans 3 and Source Serif 4 are under the SIL Open Font License (see `fonts/`).

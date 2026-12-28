@@ -1,0 +1,107 @@
+{
+  "hypothesis": {
+    "id": "BR",
+    "name": "Biotic resistance hypothesis",
+    "definition": {
+      "lead": "An ecosystem with ",
+      "quoted": "high biodiversity is more resistant against non‐native species than an ecosystem with lower biodiversity"
+    },
+    "definitionSource": {
+      "label": "Enders et al. 2020, Table 1, row BR (the Hi Knowledge network paper)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8647925/#geb13082-tbl-0001"
+    },
+    "alias": "Also called the diversity-invasibility hypothesis. Usually traced to Elton (1958).",
+    "networkUrl": "https://v2020.hi-knowledge.org/invasion-biology/",
+    "spreadsheetUrl": "https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Biotic_resistance.xlsx"
+  },
+  "branches": [
+    {
+      "id": "diversity",
+      "name": "Diversity-based resistance",
+      "claim": "More native species means more resistance.",
+      "relation": "direct",
+      "note": "This is the proposition in the Hi Knowledge definition. Number of native species is the cause being tested.",
+      "studies": ["leprieur", "petruzzella"]
+    },
+    {
+      "id": "predator",
+      "name": "Predator-mediated resistance",
+      "claim": "A resident predator resists an invader by eating it.",
+      "relation": "indirect",
+      "note": "This is one mechanism that could produce resistance. It can be strong or weak whatever the number of native species, so evidence about it does not test the definition directly.",
+      "studies": ["cuthbert"]
+    }
+  ],
+  "origins": {
+    "author": { "label": "Author-reported", "help": "The publication itself says or shows this. We paraphrase it." },
+    "expert": { "label": "Expert annotation", "help": "Defined or coded by the Hi Knowledge researchers." },
+    "ours": { "label": "Our interpretation", "help": "Our own reading. The publication does not state it in this form." }
+  },
+  "dimensions": {
+    "H": { "name": "Hypothesis", "question": "What does the study claim?" },
+    "O": { "name": "Operationalization", "question": "How is it tested, and with which measures?" },
+    "C": { "name": "Context", "question": "Which conditions matter?" },
+    "E": { "name": "Evidence", "question": "What did the study find?" }
+  },
+  "assessment": [
+    { "id": "relation", "name": "Relationship to the central hypothesis", "origin": "ours",
+      "values": {
+        "leprieur": { "text": "Direct test", "claims": ["L-H2", "L-O1"] },
+        "petruzzella": { "text": "Direct test", "claims": ["P-H2", "P-O1"] },
+        "cuthbert": { "text": "Indirect, mechanistic", "claims": ["C-N1"] } } },
+    { "id": "finding", "name": "Reported finding", "origin": "author",
+      "values": {
+        "leprieur": { "text": "No significant support", "claims": ["L-E1", "L-E2"] },
+        "petruzzella": { "text": "Supporting", "claims": ["P-E2", "P-E8"] },
+        "cuthbert": { "text": "Limited resistance", "claims": ["C-E2", "C-E4"] } } },
+    { "id": "annotation", "name": "Hi Knowledge annotation", "origin": "expert",
+      "values": {
+        "leprieur": { "text": "Questioned", "claims": ["L-X1"] },
+        "petruzzella": { "text": "Not listed", "claims": ["P-X1"] },
+        "cuthbert": { "text": "Not listed", "claims": ["C-X1"] } } }
+  ],
+  "comparisonRule": "Take the sentence study A tests and swap in study B’s measurements. If the sentence stays the same, the difference is one of measurement. If the sentence itself has to change, the difference is one of meaning.",
+  "comparisons": [
+    {
+      "id": "leprieur-petruzzella",
+      "pair": ["leprieur", "petruzzella"],
+      "verdict": "measurement",
+      "headline": "Same proposition, measured differently",
+      "summary": "Both ask whether more native species means more resistance. They reach different findings with different scales, designs and outcomes, so the findings are not a head-on contradiction.",
+      "aspects": [
+        { "name": "Proposed cause", "kind": "same", "a": "Number of native fish species", "b": "Number of native plant species", "why": "Native species richness is the cause in both.", "claims": ["L-O1", "P-O1"] },
+        { "name": "How the cause varies", "kind": "measurement", "a": "Counted as it occurs in nature", "b": "Set by the experimenters: 0, 1, 2 or 4 species", "why": "Observing and manipulating richness address the same sentence, but support different strengths of causal inference.", "claims": ["L-O1", "P-O1"] },
+        { "name": "Outcome", "kind": "measurement", "a": "Number of established non-native species", "b": "Rooting and growth of one invader", "why": "Both stand for invasion success. This is the closest call: a count of successful invaders and the vigour of one invader can come apart.", "claims": ["L-O2", "P-O3", "P-O4"] },
+        { "name": "Scale", "kind": "measurement", "a": "River basins worldwide", "b": "10-litre buckets", "why": "The sentence is unchanged, but Petruzzella et al. note that small and large scales often give opposite patterns.", "claims": ["L-C1", "P-C6", "P-C4"] },
+        { "name": "Extra hypothesis", "kind": "meaning", "a": "None about which species are present", "b": "Species similar to the invader resist it most", "why": "Petruzzella’s third hypothesis is about which species are present, not how many. It is a different proposition inside the same paper.", "claims": ["P-H3", "P-E5"] }
+      ]
+    },
+    {
+      "id": "petruzzella-cuthbert",
+      "pair": ["petruzzella", "cuthbert"],
+      "verdict": "meaning",
+      "headline": "Different propositions under one name",
+      "summary": "Both are controlled experiments on resistance, but one varies how many native species there are and the other examines what a single predator eats. Weak predation would not refute a diversity effect, and a diversity effect would not show that predation is strong.",
+      "aspects": [
+        { "name": "Proposed cause", "kind": "meaning", "a": "Number of native species", "b": "Feeding choices of one native predator", "why": "Swapping these changes the sentence being tested.", "claims": ["P-O1", "C-H2", "C-N1"] },
+        { "name": "Mechanism", "kind": "meaning", "a": "Competition between plants", "b": "Predation", "why": "These are different ecological processes, acting between different trophic levels.", "claims": ["P-H2", "C-H2"] },
+        { "name": "Who resists", "kind": "meaning", "a": "The plant community", "b": "One predator species", "why": "Resistance is a property of a community in one study and of an interaction in the other.", "claims": ["P-O1", "C-C1"] },
+        { "name": "Outcome", "kind": "measurement", "a": "Rooting and growth of the invader", "b": "Number of invaders eaten", "why": "Both are proxies for invasion success. Eating is the more distant one, because establishment was not observed.", "claims": ["P-O3", "C-O2", "C-N1"] },
+        { "name": "Design", "kind": "same", "a": "Controlled experiment", "b": "Controlled experiment", "why": "Both assign treatments rather than observing them in the field.", "claims": ["P-C1", "C-C2"] }
+      ]
+    },
+    {
+      "id": "leprieur-cuthbert",
+      "pair": ["leprieur", "cuthbert"],
+      "verdict": "meaning",
+      "headline": "Different propositions, and different measurements too",
+      "summary": "Neither study reports strong resistance, but they are not two votes against the same claim. One finds no significant richness pattern worldwide. The other finds that one predator prefers native prey.",
+      "aspects": [
+        { "name": "Proposed cause", "kind": "meaning", "a": "Number of native species", "b": "Feeding choices of one native predator", "why": "A basin can be rich or poor in species whatever one predator prefers to eat.", "claims": ["L-O1", "C-H2", "C-N1"] },
+        { "name": "Mechanism", "kind": "meaning", "a": "Competition, assumed and not observed", "b": "Predation, observed directly", "why": "The process that is supposed to do the resisting is different.", "claims": ["L-H1", "C-E1"] },
+        { "name": "Outcome", "kind": "measurement", "a": "Number of established non-native species", "b": "Number of invaders eaten", "why": "Each is a proxy for invasion success, at opposite ends of the process.", "claims": ["L-O2", "C-O2"] },
+        { "name": "Scale", "kind": "measurement", "a": "River basins worldwide", "b": "Single animals in 8 cm dishes", "why": "A difference in where the measurement is made. It limits how far each result generalizes.", "claims": ["L-C1", "C-C2"] }
+      ]
+    }
+  ]
+}

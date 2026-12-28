@@ -1,0 +1,118 @@
+[
+  {
+    "id": "leprieur", "short": "Leprieur 2008", "branch": "diversity", "relation": "direct",
+    "citation": "Leprieur F, Beauchard O, Blanchet S, Oberdorff T, Brosse S (2008). Fish invasions in the world’s river systems: when natural processes are blurred by human activities. PLoS Biology 6(2): e28.",
+    "doi": "10.1371/journal.pbio.0060028", "base": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2225436/",
+    "licence": "CC BY (stated in the article)", "tagline": "Fish in river basins worldwide",
+    "finding": "No significant support",
+    "variables": { "x": "Native fish species per basin", "y": "Established non-native fish species per basin" },
+    "hoce": {
+      "H": [ { "label": "Claim tested", "text": "Basins with fewer native fish species host more non-native ones.", "claims": ["L-H1", "L-H2"] },
+             { "label": "Related claims", "text": "Human activity and biotic acceptance are tested on the same data.", "claims": ["L-H3"] } ],
+      "O": [ { "label": "Explanatory variable", "text": "Number of native fish species.", "claims": ["L-O1"] },
+             { "label": "Outcome", "text": "Number of established non-native fish species.", "claims": ["L-O2"] },
+             { "label": "Test", "text": "Rank correlation after controlling for environment and human activity.", "claims": ["L-O3"] } ],
+      "C": [ { "label": "Setting", "text": "1,055 river basins on over 80% of Earth’s land surface; 597 with complete data.", "claims": ["L-C1", "L-C2"] },
+             { "label": "Organisms", "text": "Freshwater fish, 9,968 species.", "claims": ["L-C1"] },
+             { "label": "Design", "text": "Observational. Introduction effort is represented by proxies such as GDP.", "claims": ["L-C3", "L-N2"] } ],
+      "E": [ { "label": "Main result", "text": "No significant link between native and non-native richness (rₛ = −0.034, p = 0.400).", "claims": ["L-E1", "L-E2"] },
+             { "label": "What mattered more", "text": "Human factors carried 70% of the independent effect.", "claims": ["L-E3"] },
+             { "label": "How to read it", "text": "Absence of significant support, not proof that resistance is absent.", "claims": ["L-N1"] } ]
+    },
+    "causal": {
+      "title": "An association, adjusted for other factors",
+      "limit": "Richness was observed, not assigned. The adjusted correlation can miss factors that were not measured, and introduction effort enters only through proxies.",
+      "nodes": [
+        { "id": "env", "text": "Environment: basin area, altitude range, productivity", "col": 2, "row": 1, "kind": "adjusted" },
+        { "id": "x", "text": "Native fish richness", "col": 1, "row": 2, "kind": "measured" },
+        { "id": "y", "text": "Non-native fish richness", "col": 3, "row": 2, "kind": "outcome" },
+        { "id": "hum", "text": "Human activity: GDP, urban area, population", "col": 2, "row": 3, "kind": "adjusted" },
+        { "id": "prop", "text": "Actual introduction effort", "col": 3, "row": 4, "kind": "unmeasured" }
+      ],
+      "edges": [
+        { "from": "x", "to": "y", "status": "association", "text": "The hypothesized effect: negative. Tested as an adjusted correlation and not significant.", "claims": ["L-O3", "L-E1"] },
+        { "from": "env", "to": "x", "status": "background", "text": "Basin area and productivity correlate with native richness, so they were controlled for.", "claims": ["L-C4"] },
+        { "from": "env", "to": "y", "status": "background", "text": "Altitude range and basin area correlate weakly but positively with non-native richness.", "claims": ["L-E6"] },
+        { "from": "hum", "to": "y", "status": "association", "text": "All three human indicators are positively related to non-native richness.", "claims": ["L-E3", "L-E6"] },
+        { "from": "prop", "to": "y", "status": "unmeasured", "text": "How many fish were released, and how often, was not measured directly.", "claims": ["L-C3", "L-N2"] }
+      ]
+    }
+  },
+  {
+    "id": "petruzzella", "short": "Petruzzella 2018", "branch": "diversity", "relation": "direct",
+    "citation": "Petruzzella A, Manschot J, van Leeuwen CHA, Grutters BMC, Bakker ES (2018). Mechanisms of invasion resistance of aquatic plant communities. Frontiers in Plant Science 9: 134.",
+    "doi": "10.3389/fpls.2018.00134", "base": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5811644/",
+    "licence": "CC BY (stated in the article)", "tagline": "Water plants in greenhouse buckets",
+    "finding": "Supporting",
+    "variables": { "x": "Native plant species planted (0, 1, 2, 4)", "y": "Rooting and growth of one invader" },
+    "hoce": {
+      "H": [ { "label": "Claim tested", "text": "An invader establishes less well where there are more native plant species.", "claims": ["P-H1", "P-H2"] },
+             { "label": "Related claims", "text": "Rooted natives, being most like the invader, resist it most.", "claims": ["P-H3"] } ],
+      "O": [ { "label": "Explanatory variable", "text": "Native richness set at 0, 1, 2 or 4 species, at constant plant density.", "claims": ["P-O1", "P-O2"] },
+             { "label": "Outcome", "text": "Whether the invader rooted, and its root and shoot growth.", "claims": ["P-O3", "P-O4"] },
+             { "label": "Test", "text": "Mixed models on richness, plus a split into selection and complementarity effects.", "claims": ["P-O5", "P-O6"] } ],
+      "C": [ { "label": "Setting", "text": "72 mesocosms in a Dutch greenhouse over 10 weeks.", "claims": ["P-C1"] },
+             { "label": "Organisms", "text": "Four native submerged plants and one invader, Lagarosiphon major.", "claims": ["P-C2"] },
+             { "label": "Design", "text": "Controlled experiment with nutrients mainly in the sediment.", "claims": ["P-C1", "P-C3"] } ],
+      "E": [ { "label": "Main result", "text": "Rooting became less likely as richness rose (χ² = 9.25, p = 0.002), and shoot growth fell.", "claims": ["P-E2", "P-E3"] },
+             { "label": "What mattered more", "text": "Mainly a selection effect: productive rooted species did most of the resisting.", "claims": ["P-E4", "P-E5", "P-E6"] },
+             { "label": "How to read it", "text": "Supporting, with the caveat that the trend includes buckets with no native plants.", "claims": ["P-N1"] } ]
+    },
+    "causal": {
+      "title": "An experiment on richness, with species identity entangled",
+      "limit": "Assigning richness supports a causal reading inside these buckets. But richer mixtures are also more likely to contain a strong competitor, so the number of species and which species they are cannot be fully separated.",
+      "nodes": [
+        { "id": "x", "text": "Native plant richness", "col": 1, "row": 1, "kind": "manipulated" },
+        { "id": "id", "text": "Which species are present", "col": 1, "row": 3, "kind": "manipulated" },
+        { "id": "bio", "text": "Native plant biomass", "col": 2, "row": 2, "kind": "measured" },
+        { "id": "y", "text": "Invader rooting and growth", "col": 3, "row": 2, "kind": "outcome" },
+        { "id": "res", "text": "Field conditions and introduction effort", "col": 3, "row": 4, "kind": "unmeasured" }
+      ],
+      "edges": [
+        { "from": "x", "to": "y", "status": "experiment", "text": "Richness was assigned. The invader rooted and grew less at higher richness.", "claims": ["P-E2", "P-E3"] },
+        { "from": "x", "to": "bio", "status": "experiment", "text": "Four-species buckets held 29.2% more native biomass than the average monoculture.", "claims": ["P-E9"] },
+        { "from": "id", "to": "bio", "status": "experiment", "text": "The two rooted species produced most of the biomass: the selection effect.", "claims": ["P-E4"] },
+        { "from": "bio", "to": "y", "status": "hypothesized", "text": "The authors propose that greater native biomass suppressed the invader. This link was inferred, not manipulated.", "claims": ["P-E8"] },
+        { "from": "res", "to": "y", "status": "unmeasured", "text": "Every bucket received the same two invader fragments, so effects of introduction effort or field conditions were not studied.", "claims": ["P-C4", "P-C5"] }
+      ]
+    }
+  },
+  {
+    "id": "cuthbert", "short": "Cuthbert 2018", "branch": "predator", "relation": "indirect",
+    "citation": "Cuthbert RN, Dickey JWE, McMorrow C, Laverty C, Dick JTA (2018). Resistance is futile: lack of predator switching and a preference for native prey predict the success of an invasive prey species. Royal Society Open Science 5(8): 180339.",
+    "doi": "10.1098/rsos.180339", "base": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6124139/",
+    "licence": "CC BY 4.0 (stated in the article)", "tagline": "One predator, two prey, in the lab",
+    "finding": "Limited resistance",
+    "variables": { "x": "Share of native and invasive prey offered", "y": "Prey eaten by one native predator" },
+    "hoce": {
+      "H": [ { "label": "Claim tested", "text": "An invader succeeds if the native predator prefers native prey and does not switch to the invader.", "claims": ["C-H2"] },
+             { "label": "Related claims", "text": "The authors describe resistance as coming from resident predators and competitors, and as rising with richness.", "claims": ["C-H1"] } ],
+      "O": [ { "label": "Explanatory variable", "text": "Density of each prey alone, then the ratio of native to invasive prey.", "claims": ["C-O1", "C-O2"] },
+             { "label": "Outcome", "text": "Number of each prey eaten.", "claims": ["C-O1", "C-O2"] },
+             { "label": "Test", "text": "Functional response curves and Chesson’s selectivity index.", "claims": ["C-O1", "C-O3"] } ],
+      "C": [ { "label": "Setting", "text": "Single predators in 8 cm laboratory dishes, 3 to 24 hours.", "claims": ["C-C2", "C-O1", "C-O2"] },
+             { "label": "Organisms", "text": "A native amphipod predator, a native mayfly and an invasive amphipod.", "claims": ["C-C1"] },
+             { "label": "Design", "text": "Controlled experiment. Native species richness was not varied.", "claims": ["C-C2", "C-N1"] } ],
+      "E": [ { "label": "Main result", "text": "The predator preferred the native mayfly (χ² = 59.29, p < 0.001) and did not switch.", "claims": ["C-E2", "C-E3"] },
+             { "label": "What mattered more", "text": "Offered alone, both prey were eaten at similar rates. The preference appeared only when both were present.", "claims": ["C-E1", "C-E5"] },
+             { "label": "How to read it", "text": "Limited predator-mediated resistance. Indirect evidence for the central hypothesis.", "claims": ["C-E4", "C-N1"] } ]
+    },
+    "causal": {
+      "title": "One link in the chain, tested closely",
+      "limit": "Prey supply was assigned, so the feeding result is causal within the dishes. The steps from there to establishment, and from biodiversity to predation, were not tested.",
+      "nodes": [
+        { "id": "div", "text": "Native biodiversity", "col": 1, "row": 1, "kind": "unmeasured" },
+        { "id": "x", "text": "Prey ratio offered", "col": 1, "row": 3, "kind": "manipulated" },
+        { "id": "diet", "text": "Predator’s choice of prey", "col": 2, "row": 2, "kind": "outcome" },
+        { "id": "mort", "text": "Losses in the invader population", "col": 3, "row": 2, "kind": "unmeasured" },
+        { "id": "est", "text": "Invader establishment", "col": 3, "row": 4, "kind": "unmeasured" }
+      ],
+      "edges": [
+        { "from": "x", "to": "diet", "status": "experiment", "text": "The ratio was assigned. Native prey were over-represented in the diet, and preference changed with the ratio.", "claims": ["C-O2", "C-E2", "C-E6"] },
+        { "from": "diet", "to": "mort", "status": "hypothesized", "text": "The authors infer that a preference for native prey relieves the invader from predation.", "claims": ["C-E4", "C-E7"] },
+        { "from": "mort", "to": "est", "status": "unmeasured", "text": "No population was followed, so establishment was never observed.", "claims": ["C-N1"] },
+        { "from": "div", "to": "diet", "status": "unmeasured", "text": "The link the central hypothesis needs. Species richness was not varied.", "claims": ["C-N1"] }
+      ]
+    }
+  }
+]
