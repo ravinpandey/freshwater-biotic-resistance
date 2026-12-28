@@ -31,6 +31,12 @@ export function evidenceView(data, selectedId) {
 
   function drawList() {
     const found = data.claims.filter(matches);
+    // Keep the detail in step with the list: if the filters hide the open claim, open the first match.
+    if (!found.some((c) => c.id === selected)) {
+      selected = found[0]?.id ?? null;
+      if (location.hash.startsWith("#claim-")) history.replaceState(null, "", "#evidence");
+      drawDetail();
+    }
     count.textContent = `${found.length} of ${data.claims.length} statements`;
     list.replaceChildren(...(found.length ? found.map((c, i) => h("li", {},
       c.study !== found[i - 1]?.study && h("h3", {}, studyName(data.study(c.study))),
@@ -46,6 +52,10 @@ export function evidenceView(data, selectedId) {
   }
 
   function drawDetail() {
+    if (!selected) {
+      detail.replaceChildren(h("p", {}, "No statement matches these filters."));
+      return;
+    }
     const claim = data.claim(selected);
     const study = data.study(claim.study);
     const url = sourceUrl(claim, study);

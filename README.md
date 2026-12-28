@@ -8,7 +8,7 @@ An interactive comparison of how three freshwater studies interpret, measure and
 
 ## The answer in short
 
-Leprieur 2008 and Petruzzella 2018 test the same claim, that more native species means more resistance to invaders. They differ in measurement: one counts fish species in river basins worldwide, the other plants 0 to 4 species in buckets. Cuthbert 2018 makes a different claim under the same name, that a native predator resists an invader by eating it. That is a difference in meaning.
+Leprieur 2008 and Petruzzella 2018 test the same claim, that more native species means more resistance to invaders. They differ in measurement: one counts fish species in river basins worldwide, the other plants 0 to 4 species in buckets. Cuthbert 2018 does not test that claim. It examines a related mechanism, whether a native predator resists an invader by eating it, without varying the number of native species. That is a difference in meaning.
 
 | | Leprieur 2008 | Petruzzella 2018 | Cuthbert 2018 |
 |---|---|---|---|
@@ -62,13 +62,21 @@ Leprieur 2008 and Petruzzella 2018 test the same claim, that more native species
 
 ## Run it locally
 
-There is nothing to install or build. The page loads JSON files, so it needs a local server:
+The application needs no installation or build step. The page loads JSON files, so it needs a local server:
 
 ```sh
 python3 -m http.server 8000
 ```
 
 Then open http://localhost:8000. After editing the data, run `node scripts/check.mjs`. It checks that every reference resolves and rewrites `data/claims.csv`.
+
+The browser tests cover every view, filter and evidence address at desktop and phone width. They need Node.js 22 and run on GitHub after every push:
+
+```sh
+npm install
+npx playwright install chromium
+npm test
+```
 
 ```
 index.html          page shell
@@ -80,6 +88,7 @@ js/charts.js        redrawn charts
 js/parts.js, dom.js shared pieces
 js/views/           one file per view
 scripts/check.mjs   data check and CSV export
+tests/              browser tests
 ```
 
 **Deployment.** `.github/workflows/pages.yml` checks the data and publishes the site on every push to `main`. In the repository settings, Pages must be set to the source "GitHub Actions" once.
@@ -94,8 +103,8 @@ scripts/check.mjs   data check and CSV export
 
 ## AI-assisted tools
 
-- **Claude (Anthropic), Claude Opus 5.6 in Claude Code** searched for candidate papers and proposed the selection, extracted and paraphrased the statements, drafted the classifications and causal diagrams, wrote the code and this README, and checked the statements and links against the online articles.
-- **ChatGPT (OpenAI)** reviewed the paper selection. Its suggestions led to the two branches and the separate evidence labels.
+- **Claude (Anthropic), Claude Opus 5.6 in Claude Code** searched for candidate papers and proposed the selection, extracted and paraphrased the statements, drafted the classifications and causal diagrams, wrote the code, the tests and this README, and checked the statements and links against the online articles.
+- **ChatGPT (OpenAI)** reviewed the paper selection. Its suggestions led to the two branches and the separate evidence labels. It later reviewed the finished application, which led to a fix in the evidence filters, a clearer introduction and the browser tests.
 
 The candidate chose the direction, approved the papers and set the evidence framework and the requirements. The application itself contains no AI component and sends no data anywhere.
 
