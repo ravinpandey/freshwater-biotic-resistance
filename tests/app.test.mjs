@@ -4,10 +4,12 @@ import assert from "node:assert/strict";
 import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
 import { extname } from "node:path";
+import { createRequire } from "node:module";
 import { chromium } from "playwright";
 
 const ROOT = new URL("../", import.meta.url);
 const MIME = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".woff2": "font/woff2" };
+const AXE = createRequire(import.meta.url).resolve("axe-core/axe.min.js");
 const claims = JSON.parse(await readFile(new URL("data/claims.json", ROOT)));
 let server, browser, base;
 
@@ -45,7 +47,7 @@ for (const [device, viewport] of [["desktop", { width: 1280, height: 860 }], ["p
   check("tabs open every view", "", async (page) => {
     for (const view of ["compare", "meaning", "causal", "evidence", "method", "network"]) {
       await page.click(`.tabs a[href="#${view}"]`);
-      await page.waitForSelector(`main[data-view="${view}"] h2`);
+      await page.waitForSelector(`body[data-view="${view}"] main h2`);
       assert.equal(await page.getAttribute(".tabs [aria-current]", "href"), `#${view}`);
     }
   });
@@ -107,6 +109,46 @@ for (const [device, viewport] of [["desktop", { width: 1280, height: 860 }], ["p
     await page.selectOption("#filter-study", "");
     await page.click('.claim-list a[href="#claim-L-E1"]');
     await page.waitForFunction(() => document.querySelector(".detail .id")?.textContent === "L-E1");
+  });
+
+  check("a code opens its source without leaving the view", "#compare", async (page) => {
+    await page.click('tbody .refs a[href="#claim-L-E1"]');
+    assert.equal(await page.textContent("dialog[open] .id"), "L-E1");
+    await page.keyboard.press("Escape");
+    assert.equal(await count(page, "dialog[open]"), 0);
+    assert.equal(await page.evaluate(() => document.activeElement.hash), "#claim-L-E1", "focus returns to the code");
+    await page.click('tbody .refs a[href="#claim-L-N1"]');
+    await page.click('dialog .refs a >> nth=0'); // a statement it is based on
+    assert.notEqual(await page.textContent("dialog[open] .id"), "L-N1");
+    await page.click("dialog .to-evidence");
+    await page.waitForSelector('body[data-view="evidence"]');
+    assert.equal(await count(page, "dialog[open]"), 0);
+  });
+
+  check("addresses open a pair or a study", "#meaning-leprieur-cuthbert", async (page) => {
+    const pressed = () => page.locator('.controls button[aria-pressed="true"]').first().getAttribute("data-value");
+    assert.equal(await pressed(), "leprieur-cuthbert");
+    assert.equal(await count(page, ".swap .sentence"), 2);
+    await page.evaluate(() => { location.hash = "causal-cuthbert"; });
+    await page.waitForSelector('body[data-view="causal"] .dag');
+    assert.equal(await pressed(), "cuthbert");
+    await page.evaluate(() => { location.hash = "network"; });
+    await page.click('.pairs a[href="#meaning-petruzzella-cuthbert"]');
+    await page.waitForSelector('body[data-view="meaning"] .swap');
+    assert.equal(await pressed(), "petruzzella-cuthbert");
+  });
+
+  check("no accessibility problems found by axe, light and dark", "#network", async (page) => {
+    await page.addScriptTag({ path: AXE });
+    for (const colorScheme of ["light", "dark"]) {
+      await page.emulateMedia({ colorScheme, reducedMotion: "reduce" });
+      for (const view of ["network", "compare", "meaning", "causal", "evidence", "method"]) {
+        await page.evaluate((v) => { location.hash = v; }, view);
+        await page.waitForSelector(`body[data-view="${view}"] main h2`);
+        const { violations } = await page.evaluate(() => axe.run());
+        assert.deepEqual(violations.map((v) => `${colorScheme} ${view} ${v.id}: ${v.nodes[0].html}`), []);
+      }
+    }
   });
 
   check("every claim has a working address", "#evidence", async (page) => {

@@ -12,8 +12,8 @@ const EDGE = {
 const NODE = { manipulated: "Set by the researchers", measured: "Measured", adjusted: "Controlled for", outcome: "Outcome", unmeasured: "Not measured" };
 const state = { study: null };
 
-export function causalView(data) {
-  state.study ??= data.studies[0].id;
+export function causalView(data, studyId) {
+  state.study = data.study(studyId)?.id ?? state.study ?? data.studies[0].id;
   const holder = h("div", {});
 
   function draw(focus) {
@@ -42,7 +42,7 @@ export function causalView(data) {
     }
 
     holder.replaceChildren(
-      h("div", { class: "controls" }, choice("Study", data.studies.map((s) => [s.id, s.short]), state.study, (v) => { state.study = v; draw(v); })),
+      h("div", { class: "controls" }, choice("Study", data.studies.map((s) => [s.id, s.short]), state.study, (v) => { state.study = v; history.replaceState(null, "", `#causal-${v}`); draw(v); })),
       h("h3", {}, title),
       h("div", { class: "causal" }, diagram, h("ol", { class: "edges" }, items)),
       h("div", { class: "limit" }, h("h3", {}, "What this design cannot show"), h("p", {}, limit), h("p", { class: "meta" }, originTag(data, "project"))));

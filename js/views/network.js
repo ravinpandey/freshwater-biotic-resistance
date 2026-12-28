@@ -1,6 +1,6 @@
 import { h, externalLink } from "../dom.js";
 import { connect } from "../connect.js";
-import { claimLinks, claimItem, originTag, studyName } from "../parts.js";
+import { claimLinks, claimItem, kindTag, originTag, studyName } from "../parts.js";
 
 export function networkView(data) {
   const { hypothesis, branches } = data.framework;
@@ -44,7 +44,7 @@ export function networkView(data) {
       h("p", { class: "lead" }, s.hoce.H[0].text),
       h("dl", { class: "vars" }, h("dt", {}, "Varied or compared"), h("dd", {}, s.variables.x), h("dt", {}, "Measured"), h("dd", {}, s.variables.y)),
       h("ul", { class: "claims" }, s.hoce.E[0].claims.map((id) => claimItem(data, id))),
-      h("p", { class: "links" }, externalLink(`https://doi.org/${s.doi}`, "Open the paper"), h("a", { href: "#causal" }, "See the causal diagrams"))],
+      h("p", { class: "links" }, externalLink(`https://doi.org/${s.doi}`, "Open the paper"), h("a", { href: `#causal-${s.id}` }, "See its causal diagram"))],
   };
 
   function select(id) {
@@ -65,10 +65,17 @@ export function networkView(data) {
     h("section", { class: "network" },
       h("div", {},
         tree,
-        h("p", { class: "key" }, 
+        h("p", { class: "key" },
           h("span", {}, h("span", { class: "line direct" }), "Direct test of the hypothesis"),
           h("span", {}, h("span", { class: "line indirect" }), "Indirect, about a mechanism"))),
       panel),
+    h("section", {},
+      h("h2", {}, "Do the studies differ in measurement or in meaning?"),
+      h("p", { class: "intro" }, "Two studies can share a hypothesis and measure it differently, or share only its name. Choose a pair to see the reasons."),
+      h("ul", { class: "pairs" }, data.framework.comparisons.map((c) => h("li", {}, h("a", { href: `#meaning-${c.id}` },
+        h("span", { class: "names" }, c.pair.map((id) => studyName(data.study(id)))),
+        h("strong", {}, c.headline), kindTag(c.verdict))))),
+      h("p", { class: "meta gap-small" }, originTag(data, "project"), "The verdicts on these pairs were made for this project.")),
     h("section", {},
       h("h2", {}, "Three labels per study, not one verdict"),
       h("p", { class: "intro" }, "A single “supports” or “contradicts” would hide what each study can and cannot say, so three questions are kept apart."),

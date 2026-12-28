@@ -5,6 +5,7 @@
     "doi": "10.1371/journal.pbio.0060028", "base": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2225436/",
     "licence": "CC BY (stated in the article)", "tagline": "Fish in river basins worldwide",
     "finding": "No significant support",
+    "proposition": { "cause": "more native fish species live in a river basin", "effect": "fewer non-native fish species should be established", "idea": "More native species, less invasion.", "claims": ["L-H2", "L-O1", "L-O2"] },
     "variables": { "x": "Native fish species per basin", "y": "Established non-native fish species per basin" },
     "hoce": {
       "H": [ { "label": "Claim tested", "text": "Basins with fewer native fish species host more non-native ones.", "claims": ["L-H1", "L-H2"] },
@@ -44,6 +45,7 @@
     "doi": "10.3389/fpls.2018.00134", "base": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5811644/",
     "licence": "CC BY (stated in the article)", "tagline": "Water plants in greenhouse buckets",
     "finding": "Supporting",
+    "proposition": { "cause": "more native plant species grow in a bucket", "effect": "an invading plant should root and grow less", "idea": "More native species, less invasion.", "claims": ["P-H2", "P-O1", "P-O3"] },
     "variables": { "x": "Native plant species planted (0, 1, 2, 4)", "y": "Rooting and growth of one invader" },
     "hoce": {
       "H": [ { "label": "Claim tested", "text": "An invader establishes less well where there are more native plant species.", "claims": ["P-H1", "P-H2"] },
@@ -83,6 +85,7 @@
     "doi": "10.1098/rsos.180339", "base": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6124139/",
     "licence": "CC BY 4.0 (stated in the article)", "tagline": "One predator, two prey, in the lab",
     "finding": "Limited resistance",
+    "proposition": { "cause": "a native predator prefers native prey and does not switch", "effect": "the invader should meet little resistance", "idea": "A choosy predator, weak resistance.", "claims": ["C-H2", "C-O2"] },
     "variables": { "x": "Share of native and invasive prey offered", "y": "Prey eaten by one native predator" },
     "hoce": {
       "H": [ { "label": "Claim tested", "text": "An invader succeeds if the native predator prefers native prey and does not switch to the invader.", "claims": ["C-H2"] },

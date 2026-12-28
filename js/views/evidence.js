@@ -1,9 +1,6 @@
-import { h, externalLink } from "../dom.js";
-import { sourceUrl } from "../data.js";
-import { chart } from "../charts.js";
-import { claimLinks, originLegend, originTag, studyName } from "../parts.js";
+import { h } from "../dom.js";
+import { SOURCE_TYPES, claimDetail, originLegend, studyName } from "../parts.js";
 
-const TYPES = { passage: "Text passage", figure: "Figure", table: "Table", spreadsheet: "Spreadsheet" };
 const blank = () => ({ study: "", dimension: "", origin: "", type: "", query: "" });
 let filters = blank();
 
@@ -27,7 +24,7 @@ export function evidenceView(data, selectedId) {
     select("study", "Study", data.studies.map((s) => [s.id, s.short])),
     select("dimension", "Part", Object.entries(dimensions).map(([k, d]) => [k, d.name])),
     select("origin", "Who says it", Object.entries(origins).map(([k, o]) => [k, o.label])),
-    select("type", "Source", Object.entries(TYPES)));
+    select("type", "Source", Object.entries(SOURCE_TYPES)));
 
   function drawList() {
     const found = data.claims.filter(matches);
@@ -56,21 +53,7 @@ export function evidenceView(data, selectedId) {
       detail.replaceChildren(h("p", {}, "No statement matches these filters."));
       return;
     }
-    const claim = data.claim(selected);
-    const study = data.study(claim.study);
-    const url = sourceUrl(claim, study);
-    const isPaper = claim.source && claim.source.type !== "spreadsheet";
-    detail.replaceChildren(...[
-      h("p", { class: "meta" }, studyName(study), h("span", {}, dimensions[claim.dimension].name), h("span", { class: "id" }, claim.id)),
-      h("h3", {}, claim.statement),
-      h("p", { class: "meta" }, originTag(data, claim.origin), h("span", {}, origins[claim.origin].help)),
-      claim.source && h("dl", { class: "vars" }, h("dt", {}, "Where"), h("dd", {}, claim.source.label), h("dt", {}, "Type"), h("dd", {}, TYPES[claim.source.type])),
-      url && externalLink(url, claim.source.type === "spreadsheet" ? "Download the spreadsheet" : `Open the ${claim.source.type} in the source`, { class: "button" }),
-      claim.source?.find && h("p", { class: "note" }, "Most current browsers scroll to the passage and highlight it. Otherwise the link opens the right section."),
-      claim.basedOn && h("p", {}, "Based on ", claimLinks(data, claim.basedOn)),
-      claim.chart && chart(claim.chart),
-      isPaper && h("p", { class: "note" }, study.citation, ` Licence: ${study.licence}.`),
-    ].filter(Boolean));
+    detail.replaceChildren(...claimDetail(data, selected));
   }
 
   drawList();
@@ -84,7 +67,8 @@ export function evidenceView(data, selectedId) {
 
   return [
     h("h2", {}, "Every statement, traced to its source"),
-    originLegend(data),
+    h("p", { class: "intro" }, "Choose a statement to see where it comes from and open that place in the paper."),
+    h("details", { class: "help" }, h("summary", {}, "What the three labels mean"), originLegend(data)),
     form, count,
     h("div", { class: "evidence" }, detail, list),
   ];

@@ -1,6 +1,17 @@
 // Interface pieces shared by several views.
 import { h, externalLink } from "./dom.js";
 import { sourceUrl } from "./data.js";
+import { chart } from "./charts.js";
+
+export const SOURCE_TYPES = { passage: "Text passage", figure: "Figure", table: "Table", spreadsheet: "Spreadsheet" };
+
+/** Kinds of difference between two studies. The marks keep them apart without colour. */
+export const KINDS = {
+  same: { label: "Same", mark: "=" },
+  measurement: { label: "Measurement differs", mark: "≈" },
+  meaning: { label: "Meaning differs", mark: "≠" },
+};
+export const kindTag = (kind) => h("span", { class: `kind kind-${kind}` }, `${KINDS[kind].mark} ${KINDS[kind].label}`);
 
 /** Label saying who makes a statement: the authors, the Hi Knowledge experts, or this project. */
 export const originTag = (data, origin) =>
@@ -25,6 +36,25 @@ export function claimItem(data, id) {
     h("p", { class: "meta" }, originTag(data, claim.origin),
       url ? externalLink(url, claim.source.label) : h("span", {}, "Based on ", claimLinks(data, claim.basedOn)),
       claimLinks(data, [id])));
+}
+
+/** Everything known about one claim. Shown in the evidence view and in the source window. */
+export function claimDetail(data, id, titleId) {
+  const { dimensions, origins } = data.framework;
+  const claim = data.claim(id);
+  const study = data.study(claim.study);
+  const { source } = claim;
+  return [
+    h("p", { class: "meta" }, studyName(study), h("span", {}, dimensions[claim.dimension].name), h("span", { class: "id" }, claim.id)),
+    h("h3", { id: titleId }, claim.statement),
+    h("p", { class: "meta" }, originTag(data, claim.origin), h("span", {}, origins[claim.origin].help)),
+    source && h("dl", { class: "vars" }, h("dt", {}, "Where"), h("dd", {}, source.label), h("dt", {}, "Type"), h("dd", {}, SOURCE_TYPES[source.type])),
+    source && externalLink(sourceUrl(claim, study), source.type === "spreadsheet" ? "Download the spreadsheet" : `Open the ${source.type} in the source`, { class: "button" }),
+    source?.find && h("p", { class: "note" }, "Most current browsers scroll to the passage and highlight it. Otherwise the link opens the right section."),
+    claim.basedOn && h("p", {}, "Based on ", claimLinks(data, claim.basedOn)),
+    claim.chart && chart(claim.chart),
+    source && source.type !== "spreadsheet" && h("p", { class: "note" }, study.citation, ` Licence: ${study.licence}.`),
+  ].filter(Boolean);
 }
 
 /** Group of toggle buttons where one option is active. */

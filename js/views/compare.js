@@ -37,7 +37,7 @@ export function compareView(data) {
 
   function cell(study, item) {
     if (!item) return h("td", { "data-label": study.short, class: "empty" }, "No further hypothesis part");
-    const origins = [...new Set(item.claims.map((id) => data.claim(id).origin))];
+    const origins = [...new Set(item.claims.map((id) => data.claim(id).origin))].filter((o) => o !== "author");
     return h("td", { "data-label": study.short },
       h("p", {}, item.text),
       h("p", { class: "meta" }, origins.map((o) => originTag(data, o)), claimLinks(data, item.claims)));
@@ -46,7 +46,7 @@ export function compareView(data) {
   draw();
   return [
     h("h2", {}, "The three studies side by side"),
-    h("p", { class: "intro" }, "Pick one part of the framework, or hide a study to compare two. Codes such as L-E1 open the evidence behind a cell."),
+    h("p", { class: "intro" }, "Pick one part of the framework, or hide a study to compare two. Cells paraphrase what the authors report, unless a label says otherwise. Codes such as L-E1 show the source."),
     holder,
   ];
 }

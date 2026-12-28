@@ -60,7 +60,7 @@
         "petruzzella": { "text": "Not listed", "claims": ["P-X1"] },
         "cuthbert": { "text": "Not listed", "claims": ["C-X1"] } } }
   ],
-  "comparisonRule": "Take the sentence study A tests and swap in study B’s measurements. If the sentence stays the same, the difference is one of measurement. If the sentence itself has to change, the difference is one of meaning.",
+  "comparisonRule": "Take the sentence one study tests and put in what the other study measured. If it still makes the same claim, the difference is one of measurement. If the claim has to change, the difference is one of meaning.",
   "comparisons": [
     {
       "id": "leprieur-petruzzella",
@@ -68,6 +68,7 @@
       "verdict": "measurement",
       "headline": "Same proposition, measured differently",
       "summary": "Both ask whether more native species means more resistance. They reach different findings with different scales, designs and outcomes, so the findings are not a head-on contradiction.",
+      "test": "Both sentences still say the same thing, so only the measurements changed.",
       "aspects": [
         { "name": "Proposed cause", "kind": "same", "a": "Number of native fish species", "b": "Number of native plant species", "why": "Native species richness is the cause in both.", "claims": ["L-O1", "P-O1"] },
         { "name": "How the cause varies", "kind": "measurement", "a": "Counted as it occurs in nature", "b": "Set by the experimenters: 0, 1, 2 or 4 species", "why": "Observing and manipulating richness address the same sentence, but support different strengths of causal inference.", "claims": ["L-O1", "P-O1"] },
@@ -82,6 +83,7 @@
       "verdict": "meaning",
       "headline": "Different propositions under one name",
       "summary": "Both are controlled experiments on resistance, but one varies how many native species there are and the other examines what a single predator eats. Weak predation would not refute a diversity effect, and a diversity effect would not show that predation is strong.",
+      "test": "The number of native species has dropped out of the second sentence. It is now about what a predator eats, so the claim itself has changed.",
       "aspects": [
         { "name": "Proposed cause", "kind": "meaning", "a": "Number of native species", "b": "Feeding choices of one native predator", "why": "Swapping these changes the sentence being tested.", "claims": ["P-O1", "C-H2", "C-N1"] },
         { "name": "Mechanism", "kind": "meaning", "a": "Mainly competition between plants", "b": "Predation", "why": "These are different ecological processes. Competition here is between plants at the same trophic level, while predation links two levels.", "claims": ["P-H2", "P-E11", "C-H2"] },
@@ -96,6 +98,7 @@
       "verdict": "meaning",
       "headline": "Different propositions, and different measurements too",
       "summary": "Neither study reports strong resistance, but they are not two votes against the same claim. One finds no significant richness pattern worldwide. The other finds that one predator prefers native prey.",
+      "test": "The number of native species has dropped out of the second sentence. It is now about what a predator eats, so the claim itself has changed.",
       "aspects": [
         { "name": "Proposed cause", "kind": "meaning", "a": "Number of native species", "b": "Feeding choices of one native predator", "why": "A basin can be rich or poor in species whatever one predator prefers to eat.", "claims": ["L-O1", "C-H2", "C-N1"] },
         { "name": "Mechanism", "kind": "meaning", "a": "Competition, assumed and not observed", "b": "Predation, observed directly", "why": "The process that is supposed to do the resisting is different.", "claims": ["L-H1", "C-E1"] },

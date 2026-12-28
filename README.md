@@ -18,15 +18,17 @@ Leprieur 2008 and Petruzzella 2018 test the same claim, that more native species
 
 "No significant support" is not evidence that biotic resistance is absent.
 
-## What you can do in it
+## A short tour
 
-| View | Purpose |
-|---|---|
-| Hypothesis network | See how each study connects to the central hypothesis |
-| Compare studies | Read hypothesis, operationalization, context and evidence side by side |
-| Meaning or measurement | Compare two studies at a time, with a reason for each classification |
-| Causal diagrams | See what each design tested, assumed or left unmeasured |
-| Evidence | Search and filter 65 statements and open the source passage, table or figure |
+The views follow each other, and each one ends with a link to the next.
+
+1. **Hypothesis network.** Select a box to see how a study connects to the hypothesis. Below it are the three pairs of studies, each with its verdict.
+2. **Compare studies.** Read hypothesis, operationalization, context and evidence side by side.
+3. **Meaning or measurement.** Pick a pair. The app fills one sentence with what each study measured and shows whether the claim survives the swap.
+4. **Causal diagrams.** See what each design tested, assumed or left unmeasured.
+5. **Evidence.** Search and filter 65 statements and open the source passage, table or figure.
+
+Codes such as `L-E1` appear beside every claim. Selecting one shows the source, and often a chart, without leaving the page. The letters give the study (L, P, C) and the part of the framework (H, O, C, E; X for Hi Knowledge annotations and N for project notes). Pairs, studies and statements have their own address, for example [`#meaning-petruzzella-cuthbert`](https://ravinpandey.github.io/freshwater-biotic-resistance/#meaning-petruzzella-cuthbert).
 
 | | |
 |---|---|
@@ -43,7 +45,7 @@ Leprieur 2008 and Petruzzella 2018 test the same claim, that more native species
 - *Expert annotation*: it comes from the Hi Knowledge researchers.
 - *Project interpretation*: an interpretation made for this project, linked to the statements it rests on.
 
-**Classification.** To separate measurement from meaning, the sentence one study tests is combined with the other study's measurements. If the sentence stays the same, the difference is one of measurement. If it has to change, the difference is one of meaning.
+**Classification.** To separate measurement from meaning, the sentence one study tests is filled in with what the other study measured. If it still makes the same claim, the difference is one of measurement. If the claim has to change, the difference is one of meaning.
 
 **Verification.** Search phrases used in source links were matched against the online full text, and each occurs exactly once in its article. Numbers were compared with the text, tables and figures.
 
@@ -60,6 +62,18 @@ Leprieur 2008 and Petruzzella 2018 test the same claim, that more native species
 | [`data/studies.json`](data/studies.json) | Citations, four-part summaries and causal diagrams |
 | [`data/framework.json`](data/framework.json) | Definition, branches, labels and pairwise comparisons |
 
+One statement looks like this. All scientific content sits in these files, and the code only displays it.
+
+```json
+{
+  "id": "L-O1", "study": "leprieur", "dimension": "O", "origin": "author",
+  "statement": "For biotic resistance, the explanatory variable is the number of native fish species.",
+  "source": { "type": "passage", "label": "Materials and Methods, Databases, paragraph 2", "anchor": "…", "find": "…" }
+}
+```
+
+`anchor` is the section on the publication's page, and `find` is the phrase the browser highlights there. Project interpretations carry `basedOn`, a list of the statements they rest on, instead of `source`.
+
 ## Run it locally
 
 The application needs no installation or build step. The page loads JSON files, so it needs a local server:
@@ -70,7 +84,7 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000. After editing the data, run `node scripts/check.mjs`. It checks that every reference resolves and rewrites `data/claims.csv`.
 
-The browser tests cover every view, filter and evidence address at desktop and phone width. They need Node.js 22 and run on GitHub after every push:
+The browser tests cover every view, filter and evidence address at desktop and phone width, and check accessibility with axe in light and dark mode. They need Node.js 22 and run on GitHub after every push:
 
 ```sh
 npm install
@@ -81,7 +95,7 @@ npm test
 ```
 index.html          page shell
 css/styles.css      styles, light and dark
-js/main.js          navigation between views
+js/main.js          addresses, navigation and the source window
 js/data.js          data loading and source links
 js/connect.js       lines between boxes
 js/charts.js        redrawn charts
