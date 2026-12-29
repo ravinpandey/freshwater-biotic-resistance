@@ -117,7 +117,7 @@ tests/              browser tests
 
 ## Use of AI tools
 
-I used AI tools (Claude and ChatGPT) throughout this project: to find and summarise papers before I approved the selection, to extract and classify the evidence, to write and clarify the text, to write the code, and to review the result. I set the scientific framework, directed the revisions, and take responsibility for the final content.
+I used AI tools (Claude and ChatGPT) throughout this project: to find and summarise papers before I approved the selection,to rewrite and clarify the text, to write the code, and to review the result. I set the scientific framework, directed the revisions, and take responsibility for the final content.
 
 ## Licences
 
