@@ -115,12 +115,9 @@ tests/              browser tests
 - Enders M, Havemann F, Ruland F, et al. (2020). A conceptual map of invasion biology: integrating hypotheses into a consensus network. *Global Ecology and Biogeography* 29(6): 978–991. https://doi.org/10.1111/geb.13082
 - Hi Knowledge. [Annotated spreadsheet for the biotic resistance hypothesis](https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Biotic_resistance.xlsx). Accessed 28 December 2026.
 
-## AI-assisted tools
+## Use of AI tools
 
-- **Claude (Anthropic), Claude Opus 5.6 in Claude Code** searched for candidate papers and proposed the selection, extracted and paraphrased the statements, drafted the classifications and causal diagrams, wrote the code, the tests and this README, and checked the statements and links against the online articles.
-- **ChatGPT (OpenAI)** reviewed the paper selection. Its suggestions led to the two branches and the separate evidence labels. It later reviewed the finished application, which led to a fix in the evidence filters, a clearer introduction and the browser tests. A third review compared the statements with the three papers, which led to more precise wording on experimental setup, predictions and explanatory variables.
-
-The candidate chose the direction, approved the papers and set the evidence framework and the requirements. The application itself contains no AI component and sends no data anywhere.
+I used AI tools (Claude and ChatGPT) throughout this project: to find and summarise papers before I approved the selection, to extract and classify the evidence, to write and clarify the text, to write the code, and to review the result. I set the scientific framework, directed the revisions, and take responsibility for the final content.
 
 ## Licences
 
